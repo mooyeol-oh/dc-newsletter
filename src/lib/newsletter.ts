@@ -86,7 +86,7 @@ export type NewsletterIssue = {
     research_topics: Array<{
       title: string;
       description: string;
-      related_sections: string[];
+      related_sections?: string[];
     }>;
   };
 };

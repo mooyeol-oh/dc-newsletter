@@ -32,15 +32,18 @@ Current deployment status:
 ```text
 Repository: https://github.com/mooyeol-oh/dc-newsletter
 Public data on main: generated for issue 2026-07-05
-GitHub Pages URL: still returns 404 as of the latest Phase 6 review
-Phase 6 status: not complete until GitHub Actions Pages deployment succeeds and the URL returns 200
+GitHub Pages URL: https://mooyeol-oh.github.io/dc-newsletter/
+Phase 6 status: complete
+Latest verified deployment trigger: eb3ac47 Trigger Pages deploy after enabling Pages
+Verified workflow run: 28513960488
+Verified result: build success, deploy success, site/public JSON URLs return 200 OK
 ```
 
-Known follow-up before declaring deployment complete:
+Deployment notes:
 
-- Confirm repository Settings -> Pages uses GitHub Actions.
-- Confirm the `Deploy GitHub Pages` workflow has run successfully.
-- Recheck `https://mooyeol-oh.github.io/dc-newsletter/`.
+- Repository Settings -> Pages must use GitHub Actions as the source.
+- Earlier failures were caused by GitHub Pages being disabled for the repository.
+- After enabling Pages manually, the `Deploy GitHub Pages` workflow completed successfully.
 - Keep issue index URLs base-safe for project-site routing. Use hash-only issue links such as `#/issues/2026-07-05` or generate links inside the React app from `issue_id`.
 
 If the project is deployed as a GitHub Pages project site, configure the Vite `base` path to match the repository name, for example:

@@ -93,7 +93,7 @@ Hosting:
 GitHub Pages
 ```
 
-Planned site:
+Published site:
 
 ```text
 https://mooyeol-oh.github.io/dc-newsletter/
@@ -103,8 +103,9 @@ Current deployment status:
 
 ```text
 Repository push completed.
-First issue public JSON generated.
-GitHub Pages URL still returns 404; Pages/Actions deployment must be verified before treating Phase 6 as complete.
+First issue public JSON generated and deployed.
+GitHub Pages deployment completed through GitHub Actions.
+Site URL and public JSON URLs return 200 OK.
 ```
 
 Repository:

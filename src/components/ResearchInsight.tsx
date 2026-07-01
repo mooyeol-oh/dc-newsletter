@@ -21,17 +21,23 @@ export function ResearchInsight({ issue }: ResearchInsightProps) {
         </div>
       </div>
       <div className="topic-list">
-        {insight.research_topics.map((topic) => (
-          <article key={topic.title}>
-            <h3>{topic.title}</h3>
-            <p>{topic.description}</p>
-            <div className="tag-row">
-              {topic.related_sections.map((section) => (
-                <span key={section}>{section}</span>
-              ))}
-            </div>
-          </article>
-        ))}
+        {insight.research_topics.map((topic) => {
+          const relatedSections = topic.related_sections ?? [];
+
+          return (
+            <article key={topic.title}>
+              <h3>{topic.title}</h3>
+              <p>{topic.description}</p>
+              {relatedSections.length > 0 && (
+                <div className="tag-row">
+                  {relatedSections.map((section) => (
+                    <span key={section}>{section}</span>
+                  ))}
+                </div>
+              )}
+            </article>
+          );
+        })}
       </div>
     </section>
   );

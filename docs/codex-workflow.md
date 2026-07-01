@@ -203,6 +203,9 @@ Status: approved
 Phase 5: completed
 Public JSON: generated
 Repository push: completed
-GitHub Pages URL: still returns 404
-Phase 6: partially completed, but not complete until GitHub Actions Pages deployment succeeds and the site URL returns 200
+GitHub Pages URL: https://mooyeol-oh.github.io/dc-newsletter/
+Phase 6: completed
+Latest verified deployment trigger: eb3ac47 Trigger Pages deploy after enabling Pages
+Verified workflow run: 28513960488
+Verified result: build success, deploy success, site/public JSON URLs return 200 OK
 ```
