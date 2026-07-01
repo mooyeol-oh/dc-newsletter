@@ -183,7 +183,7 @@ Workflow steps:
 ```text
 1. Checkout repository
 2. Set up Node.js
-3. Enable Corepack
+3. Set up pnpm with `pnpm/action-setup`
 4. pnpm install --frozen-lockfile
 5. pnpm run build
 6. Upload dist/ as a Pages artifact
