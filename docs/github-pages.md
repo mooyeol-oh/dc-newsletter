@@ -193,7 +193,6 @@ Recommended GitHub Actions approach:
 
 ```text
 - Use GitHub Pages environment
-- Use actions/configure-pages with enablement enabled
 - Use actions/upload-pages-artifact
 - Use actions/deploy-pages
 - Use the default GITHUB_TOKEN permissions
