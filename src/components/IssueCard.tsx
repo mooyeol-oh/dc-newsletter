@@ -5,8 +5,10 @@ type IssueCardProps = {
 };
 
 export function IssueCard({ issue }: IssueCardProps) {
+  const issueHref = `#/issues/${encodeURIComponent(issue.issue_id)}`;
+
   return (
-    <a className="issue-card" href={issue.url}>
+    <a className="issue-card" href={issueHref}>
       <span className="eyebrow">{issue.period_label}</span>
       <h2>{issue.title}</h2>
       <p>{issue.featured_title}</p>

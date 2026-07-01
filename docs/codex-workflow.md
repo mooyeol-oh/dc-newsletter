@@ -199,8 +199,10 @@ Current first issue status:
 
 ```text
 Issue: 2026-07-05
-Status: draft
+Status: approved
 Phase 5: completed
-Public JSON: not generated
-Remaining before Phase 6: human review, approval, public JSON generation, deployment
+Public JSON: generated
+Repository push: completed
+GitHub Pages URL: still returns 404
+Phase 6: partially completed, but not complete until GitHub Actions Pages deployment succeeds and the site URL returns 200
 ```

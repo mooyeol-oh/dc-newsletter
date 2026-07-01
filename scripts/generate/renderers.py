@@ -141,7 +141,7 @@ def update_public_index(issue: dict[str, Any]) -> Path:
             "title": issue.get("newsletter_name"),
             "featured_title": issue.get("featured_issue", {}).get("title_ko"),
             "published_at": issue.get("published_at"),
-            "url": f"/#/issues/{issue['issue_id']}",
+            "url": f"#/issues/{issue['issue_id']}",
         },
     )
     index["issues"] = issues
