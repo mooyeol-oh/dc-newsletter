@@ -1,0 +1,1124 @@
+{
+  "period": {
+    "start": "2026-06-29",
+    "end": "2026-07-05"
+  },
+  "candidate_count": 22,
+  "candidates": [
+    {
+      "id": "2026-06-29-robot-news-korea-75108b00fc23",
+      "canonical_url": "https://www.irobotnews.com/news/articleView.html?idxno=47189",
+      "source_url": "https://www.irobotnews.com/news/articleView.html?idxno=47189",
+      "title_original": "클로봇, GPR 기반 AI 지하구조물 점검 주행 로봇 시스템 개발 과제 선정",
+      "title_ko": null,
+      "source_name": "로봇신문",
+      "source_id": "robot-news-korea",
+      "source_type": "industry_media",
+      "source_priority": 2,
+      "language": "ko",
+      "country_or_region": "KR",
+      "published_at": "2026-07-01",
+      "collected_at": "2026-07-01T14:27:55+09:00",
+      "section_candidates": [
+        "Construction Automation & Robotics",
+        "Smart Site & Safety Intelligence"
+      ],
+      "selected_section": "Construction Automation & Robotics",
+      "thumbnail": null,
+      "raw": {
+        "feed_path": "data/raw/2026-06-29/robot-news-korea/feed.xml",
+        "html_path": "data/raw/2026-06-29/robot-news-korea/irobotnews-com-75108b00fc23.html",
+        "text_path": "data/raw/2026-06-29/robot-news-korea/irobotnews-com-75108b00fc23.txt",
+        "text_sha256": "09244f1946a2cbffc92bf203513365dc1f5b846553efb35804fdfa2079f172cf"
+      },
+      "summary": {
+        "ko_short": null,
+        "ko_bullets": [],
+        "excerpt_original": "로봇 솔루션 전문기업 클로봇(대표이사 김창구)은 ‘GPR(지표투과레이더) 기반 AI 지하구조물 점검 주행 로봇 시스템’ 개발 과제에 공동연구개발기관으로 참여한다고 1일 밝혔다. 이번 과제는 산업통상부 AI응용제품 신속상용화 지원사업의 일환으로 추진되며, 전체 사업기간은 2026년 5월부터 2027년 12월까지 약 20개월이다. 총 사업비는 62억원 규모로, 정부지원사업비 43억8000만원과 기관부담사업비 18억8000만원이 투입된다. 최근 AI 데이터센터, 반도체 클러스터, 전력망 등 주요 산업 인프라에 대한 투자가 확대되면서 기반"
+      },
+      "scores": {
+        "source_score": 26,
+        "field_application_score": 0,
+        "digital_construction_relevance_score": 34,
+        "recency_score": 11,
+        "diversity_score": 6,
+        "penalty_score": 0,
+        "total_score": 77,
+        "score_reasons": [
+          "source_score=26",
+          "language=ko",
+          "published_at=2026-07-01",
+          "section_hits=gpr, 로봇, 지하구조물"
+        ]
+      },
+      "status": "candidate",
+      "needs_review": false,
+      "notes": ""
+    },
+    {
+      "id": "2026-06-29-geo-week-news-2f8081bd7b34",
+      "canonical_url": "https://www.geoweeknews.com/articles/around-the-geospatial-3d-and-aec-industries-geo-business-courtroom-battles-and-gnss",
+      "source_url": "https://www.geoweeknews.com/articles/around-the-geospatial-3d-and-aec-industries-geo-business-courtroom-battles-and-gnss/",
+      "title_original": "Around the Geospatial, 3D, and AEC Industries: GEO Business, Courtroom Battles, and GNSS",
+      "title_ko": null,
+      "source_name": "Geo Week News",
+      "source_id": "geo-week-news",
+      "source_type": "industry_media",
+      "source_priority": 2,
+      "language": "en",
+      "country_or_region": "US",
+      "published_at": "2026-06-29",
+      "collected_at": "2026-07-01T14:27:47+09:00",
+      "section_candidates": [
+        "Reality Capture & Digital Survey",
+        "CDE & GIS"
+      ],
+      "selected_section": "Reality Capture & Digital Survey",
+      "thumbnail": null,
+      "raw": {
+        "feed_path": "data/raw/2026-06-29/geo-week-news/feed.xml",
+        "html_path": "data/raw/2026-06-29/geo-week-news/geoweeknews-com-2f8081bd7b34.html",
+        "text_path": "data/raw/2026-06-29/geo-week-news/geoweeknews-com-2f8081bd7b34.txt",
+        "text_sha256": "1a1f4f9d07f990768c5c7cae23706fb2985a186bd94a6baf0dc7c17748135de0"
+      },
+      "summary": {
+        "ko_short": null,
+        "ko_bullets": [],
+        "excerpt_original": "Every week here at Geo Week News, we have been highlighting some of our favorite stories from around the internet that cover the geospatial, 3D, and AEC industries. Whether it’s a fascinating case study, insights from an industry thought leader, or deep dives into new tools, there is never any shortage of great writing and […]"
+      },
+      "scores": {
+        "source_score": 26,
+        "field_application_score": 5,
+        "digital_construction_relevance_score": 26,
+        "recency_score": 8,
+        "diversity_score": 6,
+        "penalty_score": 0,
+        "total_score": 71,
+        "score_reasons": [
+          "source_score=26",
+          "language=en",
+          "published_at=2026-06-29",
+          "field_hits=case study",
+          "section_hits=geospatial, gnss"
+        ]
+      },
+      "status": "candidate",
+      "needs_review": false,
+      "notes": ""
+    },
+    {
+      "id": "2026-06-29-geo-week-news-55d23dc711ac",
+      "canonical_url": "https://www.geoweeknews.com/articles/sponsored/the-digital-twin-reality-check-with-nv5",
+      "source_url": "https://www.geoweeknews.com/articles/sponsored/the-digital-twin-reality-check-with-nv5/",
+      "title_original": "The Digital Twin Reality Check with NV5",
+      "title_ko": null,
+      "source_name": "Geo Week News",
+      "source_id": "geo-week-news",
+      "source_type": "industry_media",
+      "source_priority": 2,
+      "language": "en",
+      "country_or_region": "US",
+      "published_at": "2026-06-29",
+      "collected_at": "2026-07-01T14:27:48+09:00",
+      "section_candidates": [
+        "Reality Capture & Digital Survey",
+        "CDE & GIS"
+      ],
+      "selected_section": "Reality Capture & Digital Survey",
+      "thumbnail": null,
+      "raw": {
+        "feed_path": "data/raw/2026-06-29/geo-week-news/feed.xml",
+        "html_path": "data/raw/2026-06-29/geo-week-news/geoweeknews-com-55d23dc711ac.html",
+        "text_path": "data/raw/2026-06-29/geo-week-news/geoweeknews-com-55d23dc711ac.txt",
+        "text_sha256": "413ea0b9860df521163546b7a454a1c874e4b58f940f12c3fece35416d46964b"
+      },
+      "summary": {
+        "ko_short": null,
+        "ko_bullets": [],
+        "excerpt_original": "There's some growing skepticism in the industry around digital twins, and for good reason. Too many implementations stop at visualization and never become the operational systems they were designed to be. The problem isn't the technology; it's the angle of attack."
+      },
+      "scores": {
+        "source_score": 26,
+        "field_application_score": 0,
+        "digital_construction_relevance_score": 18,
+        "recency_score": 8,
+        "diversity_score": 6,
+        "penalty_score": 0,
+        "total_score": 58,
+        "score_reasons": [
+          "source_score=26",
+          "language=en",
+          "published_at=2026-06-29",
+          "section_hits=digital twin"
+        ]
+      },
+      "status": "candidate",
+      "needs_review": false,
+      "notes": ""
+    },
+    {
+      "id": "2026-06-29-google-news-zh-smart-construction-418aa4b1cb9d",
+      "canonical_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFaW1malN0c1hCNVBkOTZyMkxmZUdQSUtsR1c3MjNLcTduVlFzZGVwRjZwVXRvWXpSbWpPbGJqaFMzNVBtaFd3QllIS1gxSXhmeFVJV0ktdXgxQlkybHRvazlDRmIwQXoxa0ktMmNINE5YOWpNLUM4?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFaW1malN0c1hCNVBkOTZyMkxmZUdQSUtsR1c3MjNLcTduVlFzZGVwRjZwVXRvWXpSbWpPbGJqaFMzNVBtaFd3QllIS1gxSXhmeFVJV0ktdXgxQlkybHRvazlDRmIwQXoxa0ktMmNINE5YOWpNLUM4?oc=5",
+      "title_original": "香港安全智慧工地系统(4S)前海试点项目正式启动 - sz.gov.cn",
+      "title_ko": null,
+      "source_name": "Google News 중국어 스마트건설 검색 RSS",
+      "source_id": "google-news-zh-smart-construction",
+      "source_type": "general_news",
+      "source_priority": 5,
+      "language": "zh",
+      "country_or_region": "CN",
+      "published_at": "2026-06-29",
+      "collected_at": "2026-07-01T14:27:56+09:00",
+      "section_candidates": [
+        "BIM & Digital Engineering",
+        "Smart Site & Safety Intelligence",
+        "Construction Automation & Robotics"
+      ],
+      "selected_section": "Smart Site & Safety Intelligence",
+      "thumbnail": null,
+      "raw": {
+        "feed_path": "data/raw/2026-06-29/google-news-zh-smart-construction/feed.xml",
+        "html_path": "data/raw/2026-06-29/google-news-zh-smart-construction/news-google-com-418aa4b1cb9d.html",
+        "text_path": "data/raw/2026-06-29/google-news-zh-smart-construction/news-google-com-418aa4b1cb9d.txt",
+        "text_sha256": "9a3ac6c39aae4c80ec4faf6ee20ff44c8d32c6beed1dd3a842c15d0442a6ff1c"
+      },
+      "summary": {
+        "ko_short": null,
+        "ko_bullets": [],
+        "excerpt_original": "香港安全智慧工地系统(4S)前海试点项目正式启动 sz.gov.cn"
+      },
+      "scores": {
+        "source_score": 16,
+        "field_application_score": 5,
+        "digital_construction_relevance_score": 18,
+        "recency_score": 8,
+        "diversity_score": 10,
+        "penalty_score": 4,
+        "total_score": 53,
+        "score_reasons": [
+          "source_score=16",
+          "language=zh",
+          "published_at=2026-06-29",
+          "field_hits=项目",
+          "section_hits=智慧工地"
+        ]
+      },
+      "status": "candidate",
+      "needs_review": true,
+      "notes": ""
+    },
+    {
+      "id": "2026-06-29-the-robot-report-03bf20011b5e",
+      "canonical_url": "https://www.therobotreport.com/soft-robotic-cells-from-morph-embed-physical-ai-into-hardware",
+      "source_url": "https://www.therobotreport.com/soft-robotic-cells-from-morph-embed-physical-ai-into-hardware/",
+      "title_original": "Soft, robotic cells from morph embed physical AI into hardware",
+      "title_ko": null,
+      "source_name": "The Robot Report",
+      "source_id": "the-robot-report",
+      "source_type": "industry_media",
+      "source_priority": 2,
+      "language": "en",
+      "country_or_region": "US",
+      "published_at": "2026-06-30",
+      "collected_at": "2026-07-01T14:27:54+09:00",
+      "section_candidates": [
+        "Construction Automation & Robotics"
+      ],
+      "selected_section": "Construction Automation & Robotics",
+      "thumbnail": null,
+      "raw": {
+        "feed_path": "data/raw/2026-06-29/the-robot-report/feed.xml",
+        "html_path": "data/raw/2026-06-29/the-robot-report/therobotreport-com-03bf20011b5e.html",
+        "text_path": "data/raw/2026-06-29/the-robot-report/therobotreport-com-03bf20011b5e.txt",
+        "text_sha256": "7e2d972b2d24f8a8ccd05669ff44919dc28758588f526f0bc8ca2678f0642f8a"
+      },
+      "summary": {
+        "ko_short": null,
+        "ko_bullets": [],
+        "excerpt_original": "morph launched a physically intelligent soft robotics platform that designs and manufactures what it calls “soft robotic cells.” The post Soft, robotic cells from morph embed physical AI into hardware appeared first on The Robot Report ."
+      },
+      "scores": {
+        "source_score": 26,
+        "field_application_score": 0,
+        "digital_construction_relevance_score": 34,
+        "recency_score": 10,
+        "diversity_score": 6,
+        "penalty_score": 28,
+        "total_score": 48,
+        "score_reasons": [
+          "source_score=26",
+          "language=en",
+          "published_at=2026-06-30",
+          "section_hits=robot, robotics, physical ai"
+        ]
+      },
+      "status": "candidate",
+      "needs_review": false,
+      "notes": ""
+    },
+    {
+      "id": "2026-06-29-google-news-zh-smart-construction-2b8f730ab88a",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SZ2tIX0lxN0tJQ1lQLUhUV1pVM0tVTEs4X2FlQ0dLQ1lZNjAyVV81SWhKb3IyeEpHbGRTU2p5UVRjd1FWeG5yXy00bTE0QVd0c2dnTEFMT3JHQjF6?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SZ2tIX0lxN0tJQ1lQLUhUV1pVM0tVTEs4X2FlQ0dLQ1lZNjAyVV81SWhKb3IyeEpHbGRTU2p5UVRjd1FWeG5yXy00bTE0QVd0c2dnTEFMT3JHQjF6?oc=5",
+      "title_original": "工地也有“智慧buff”——中铝铝箔智慧工地绘就施工新图景 - 中国有色网",
+      "title_ko": null,
+      "source_name": "Google News 중국어 스마트건설 검색 RSS",
+      "source_id": "google-news-zh-smart-construction",
+      "source_type": "general_news",
+      "source_priority": 5,
+      "language": "zh",
+      "country_or_region": "CN",
+      "published_at": "2026-06-29",
+      "collected_at": "2026-07-01T14:27:58+09:00",
+      "section_candidates": [
+        "BIM & Digital Engineering",
+        "Smart Site & Safety Intelligence",
+        "Construction Automation & Robotics"
+      ],
+      "selected_section": "Smart Site & Safety Intelligence",
+      "thumbnail": null,
+      "raw": {
+        "feed_path": "data/raw/2026-06-29/google-news-zh-smart-construction/feed.xml",
+        "html_path": "data/raw/2026-06-29/google-news-zh-smart-construction/news-google-com-2b8f730ab88a.html",
+        "text_path": "data/raw/2026-06-29/google-news-zh-smart-construction/news-google-com-2b8f730ab88a.txt",
+        "text_sha256": "9a3ac6c39aae4c80ec4faf6ee20ff44c8d32c6beed1dd3a842c15d0442a6ff1c"
+      },
+      "summary": {
+        "ko_short": null,
+        "ko_bullets": [],
+        "excerpt_original": "工地也有“智慧buff”——中铝铝箔智慧工地绘就施工新图景 中国有色网"
+      },
+      "scores": {
+        "source_score": 16,
+        "field_application_score": 0,
+        "digital_construction_relevance_score": 18,
+        "recency_score": 8,
+        "diversity_score": 10,
+        "penalty_score": 4,
+        "total_score": 48,
+        "score_reasons": [
+          "source_score=16",
+          "language=zh",
+          "published_at=2026-06-29",
+          "section_hits=智慧工地"
+        ]
+      },
+      "status": "candidate",
+      "needs_review": true,
+      "notes": ""
+    },
+    {
+      "id": "2026-06-29-google-news-zh-smart-construction-87c1c434961f",
+      "canonical_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE84SE42M1hDV1MyZEJDbnYyVkItaWNsWGhFZ1AyMVNETl8zYW13UGllZXRBSk9TYUVJVk52clY0eUN0YndqdmxZV0llMkhQVWtUbFU3MDB1YkZ3THdDV2tNTkJHQ2lzd0JISWYxTFh6d212dw?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE84SE42M1hDV1MyZEJDbnYyVkItaWNsWGhFZ1AyMVNETl8zYW13UGllZXRBSk9TYUVJVk52clY0eUN0YndqdmxZV0llMkhQVWtUbFU3MDB1YkZ3THdDV2tNTkJHQ2lzd0JISWYxTFh6d212dw?oc=5",
+      "title_original": "建筑机器人扎堆亮相2026长沙筑博会 智能建造解锁未来城市生活新范式 - csteelnews.com",
+      "title_ko": null,
+      "source_name": "Google News 중국어 스마트건설 검색 RSS",
+      "source_id": "google-news-zh-smart-construction",
+      "source_type": "general_news",
+      "source_priority": 5,
+      "language": "zh",
+      "country_or_region": "CN",
+      "published_at": "2026-06-29",
+      "collected_at": "2026-07-01T14:27:57+09:00",
+      "section_candidates": [
+        "BIM & Digital Engineering",
+        "Smart Site & Safety Intelligence",
+        "Construction Automation & Robotics"
+      ],
+      "selected_section": "Construction Automation & Robotics",
+      "thumbnail": null,
+      "raw": {
+        "feed_path": "data/raw/2026-06-29/google-news-zh-smart-construction/feed.xml",
+        "html_path": "data/raw/2026-06-29/google-news-zh-smart-construction/news-google-com-87c1c434961f.html",
+        "text_path": "data/raw/2026-06-29/google-news-zh-smart-construction/news-google-com-87c1c434961f.txt",
+        "text_sha256": "9a3ac6c39aae4c80ec4faf6ee20ff44c8d32c6beed1dd3a842c15d0442a6ff1c"
+      },
+      "summary": {
+        "ko_short": null,
+        "ko_bullets": [],
+        "excerpt_original": "建筑机器人扎堆亮相2026长沙筑博会 智能建造解锁未来城市生活新范式 csteelnews.com"
+      },
+      "scores": {
+        "source_score": 16,
+        "field_application_score": 0,
+        "digital_construction_relevance_score": 18,
+        "recency_score": 8,
+        "diversity_score": 10,
+        "penalty_score": 4,
+        "total_score": 48,
+        "score_reasons": [
+          "source_score=16",
+          "language=zh",
+          "published_at=2026-06-29",
+          "section_hits=建筑机器人"
+        ]
+      },
+      "status": "candidate",
+      "needs_review": true,
+      "notes": ""
+    },
+    {
+      "id": "2026-06-29-the-robot-report-43ca1bb5cf91",
+      "canonical_url": "https://www.therobotreport.com/x-square-robot-brings-valuation-2-8b-four-consecutive-funding-rounds",
+      "source_url": "https://www.therobotreport.com/x-square-robot-brings-valuation-2-8b-four-consecutive-funding-rounds/",
+      "title_original": "X Square Robot brings its valuation to $2.8B with four consecutive funding rounds",
+      "title_ko": null,
+      "source_name": "The Robot Report",
+      "source_id": "the-robot-report",
+      "source_type": "industry_media",
+      "source_priority": 2,
+      "language": "en",
+      "country_or_region": "US",
+      "published_at": "2026-06-30",
+      "collected_at": "2026-07-01T14:27:54+09:00",
+      "section_candidates": [
+        "Construction Automation & Robotics"
+      ],
+      "selected_section": "Construction Automation & Robotics",
+      "thumbnail": null,
+      "raw": {
+        "feed_path": "data/raw/2026-06-29/the-robot-report/feed.xml",
+        "html_path": "data/raw/2026-06-29/the-robot-report/therobotreport-com-43ca1bb5cf91.html",
+        "text_path": "data/raw/2026-06-29/the-robot-report/therobotreport-com-43ca1bb5cf91.txt",
+        "text_sha256": "11f7d2a469eb2a0045525c4ab9639a46a9be8e916a77191f2fd3287f75b82718"
+      },
+      "summary": {
+        "ko_short": null,
+        "ko_bullets": [],
+        "excerpt_original": "X Square Robots' system combines foundation models, robotics hardware, a data pipeline system, and real-world deployments. The post X Square Robot brings its valuation to $2.8B with four consecutive funding rounds appeared first on The Robot Report ."
+      },
+      "scores": {
+        "source_score": 26,
+        "field_application_score": 5,
+        "digital_construction_relevance_score": 26,
+        "recency_score": 10,
+        "diversity_score": 6,
+        "penalty_score": 28,
+        "total_score": 45,
+        "score_reasons": [
+          "source_score=26",
+          "language=en",
+          "published_at=2026-06-30",
+          "field_hits=deployment",
+          "section_hits=robot, robotics"
+        ]
+      },
+      "status": "candidate",
+      "needs_review": false,
+      "notes": ""
+    },
+    {
+      "id": "2026-06-29-robot-news-korea-4d3cea71159c",
+      "canonical_url": "https://www.irobotnews.com/news/articleView.html?idxno=47183",
+      "source_url": "https://www.irobotnews.com/news/articleView.html?idxno=47183",
+      "title_original": "나우로보틱스, 한양로보틱스 합병 완료…산업용 로봇 풀 라인업 구축",
+      "title_ko": null,
+      "source_name": "로봇신문",
+      "source_id": "robot-news-korea",
+      "source_type": "industry_media",
+      "source_priority": 2,
+      "language": "ko",
+      "country_or_region": "KR",
+      "published_at": "2026-07-01",
+      "collected_at": "2026-07-01T14:27:55+09:00",
+      "section_candidates": [
+        "Construction Automation & Robotics",
+        "Smart Site & Safety Intelligence"
+      ],
+      "selected_section": "Construction Automation & Robotics",
+      "thumbnail": null,
+      "raw": {
+        "feed_path": "data/raw/2026-06-29/robot-news-korea/feed.xml",
+        "html_path": "data/raw/2026-06-29/robot-news-korea/irobotnews-com-4d3cea71159c.html",
+        "text_path": "data/raw/2026-06-29/robot-news-korea/irobotnews-com-4d3cea71159c.txt",
+        "text_sha256": "a260cd689d63768474a94f3b2c048e81a946d58de79e1b3ed71f2098f45d0844"
+      },
+      "summary": {
+        "ko_short": null,
+        "ko_bullets": [],
+        "excerpt_original": "지능형 로봇 전문기업 나우로보틱스가 한양로보틱스와의 흡수합병 절차를 완료하고 통합 운영 체계를 본격화한다고 밝혔다.이번 합병은 단순한 조직 통합을 넘어, 산업용 로봇 전 분야를 아우르는 제품 포트폴리오와 생산 역량, 고객 기반을 하나로 결합해 국내 산업용 로봇 시장에서의 경쟁력을 한층 강화하기 위한 전략적 결정이다.1997년 설립된 한양로보틱스는 국내 취출로봇 및 사출자동화 분야에서 약 30년의 업력과 기술력을 축적해 온 로봇 전문기업이다. 국내외 3000여 고객사를 기반으로 사출 성형 공정에 특화된 취출자동화 솔루션을 공급해 왔으"
+      },
+      "scores": {
+        "source_score": 26,
+        "field_application_score": 0,
+        "digital_construction_relevance_score": 26,
+        "recency_score": 11,
+        "diversity_score": 6,
+        "penalty_score": 28,
+        "total_score": 41,
+        "score_reasons": [
+          "source_score=26",
+          "language=ko",
+          "published_at=2026-07-01",
+          "section_hits=로봇, 자동화"
+        ]
+      },
+      "status": "candidate",
+      "needs_review": false,
+      "notes": ""
+    },
+    {
+      "id": "2026-06-29-robot-news-korea-41c34d25746c",
+      "canonical_url": "https://www.irobotnews.com/news/articleView.html?idxno=47182",
+      "source_url": "https://www.irobotnews.com/news/articleView.html?idxno=47182",
+      "title_original": "유비테크, 바이오닉 휴머노이드 로봇 'U1' 시리즈 공개",
+      "title_ko": null,
+      "source_name": "로봇신문",
+      "source_id": "robot-news-korea",
+      "source_type": "industry_media",
+      "source_priority": 2,
+      "language": "ko",
+      "country_or_region": "KR",
+      "published_at": "2026-07-01",
+      "collected_at": "2026-07-01T14:27:55+09:00",
+      "section_candidates": [
+        "Construction Automation & Robotics",
+        "Smart Site & Safety Intelligence"
+      ],
+      "selected_section": "Construction Automation & Robotics",
+      "thumbnail": null,
+      "raw": {
+        "feed_path": "data/raw/2026-06-29/robot-news-korea/feed.xml",
+        "html_path": "data/raw/2026-06-29/robot-news-korea/irobotnews-com-41c34d25746c.html",
+        "text_path": "data/raw/2026-06-29/robot-news-korea/irobotnews-com-41c34d25746c.txt",
+        "text_sha256": "9eee49d6004bbb4f2cf66f39bc549b537797b351ae8fa99140e2ce7f1a65ce9b"
+      },
+      "summary": {
+        "ko_short": null,
+        "ko_bullets": [],
+        "excerpt_original": "[중국 선전] 중국 휴머노이드 로봇 기업 유비테크(UBTECH, 优必选)가 30일 중국 선전(深圳)에서 바이오닉(Bionic) 휴머노이드 신제품 'U1' 시리즈 발표회를 열고 휴머노이드 로봇 산업의 미래 비전과 사업 전략을 공개했다.30일 오후 중국 선전컨벤션센터 내 유월드(U-World) 론칭 이벤트장에서 'Endless Love'를 테마로 열린 '유비테크 글로벌 론치 이벤트 2026' 행사 기조연설에서 유비테크 저우젠(James Jou) 창업자 겸 CEO는 \"휴머노이드와 구현지능(Embodied Intelligence)은 새로운"
+      },
+      "scores": {
+        "source_score": 26,
+        "field_application_score": 0,
+        "digital_construction_relevance_score": 26,
+        "recency_score": 11,
+        "diversity_score": 6,
+        "penalty_score": 28,
+        "total_score": 41,
+        "score_reasons": [
+          "source_score=26",
+          "language=ko",
+          "published_at=2026-07-01",
+          "section_hits=로봇, 휴머노이드"
+        ]
+      },
+      "status": "candidate",
+      "needs_review": false,
+      "notes": ""
+    },
+    {
+      "id": "2026-06-29-the-robot-report-f75dd867c7ef",
+      "canonical_url": "https://www.therobotreport.com/queue-raises-funding-fully-autonomous-pharmacy",
+      "source_url": "https://www.therobotreport.com/queue-raises-funding-fully-autonomous-pharmacy/",
+      "title_original": "Queue raises funding to build fully autonomous pharmacy",
+      "title_ko": null,
+      "source_name": "The Robot Report",
+      "source_id": "the-robot-report",
+      "source_type": "industry_media",
+      "source_priority": 2,
+      "language": "en",
+      "country_or_region": "US",
+      "published_at": "2026-06-30",
+      "collected_at": "2026-07-01T14:27:54+09:00",
+      "section_candidates": [
+        "Construction Automation & Robotics"
+      ],
+      "selected_section": "Construction Automation & Robotics",
+      "thumbnail": null,
+      "raw": {
+        "feed_path": "data/raw/2026-06-29/the-robot-report/feed.xml",
+        "html_path": "data/raw/2026-06-29/the-robot-report/therobotreport-com-f75dd867c7ef.html",
+        "text_path": "data/raw/2026-06-29/the-robot-report/therobotreport-com-f75dd867c7ef.txt",
+        "text_sha256": "e1b30e24591be3db2e2b609a1e01b6350dc6e287fba7ac81a2e241318a97eb5e"
+      },
+      "summary": {
+        "ko_short": null,
+        "ko_bullets": [],
+        "excerpt_original": "Queue is developing automated pharmacies to expand access to prescriptions in hospitals, retail sites, and underserved communities. The post Queue raises funding to build fully autonomous pharmacy appeared first on The Robot Report ."
+      },
+      "scores": {
+        "source_score": 26,
+        "field_application_score": 0,
+        "digital_construction_relevance_score": 26,
+        "recency_score": 10,
+        "diversity_score": 6,
+        "penalty_score": 28,
+        "total_score": 40,
+        "score_reasons": [
+          "source_score=26",
+          "language=en",
+          "published_at=2026-06-30",
+          "section_hits=robot, autonomous"
+        ]
+      },
+      "status": "candidate",
+      "needs_review": false,
+      "notes": ""
+    },
+    {
+      "id": "2026-06-29-autodesk-construction-cloud-blog-47bf5394e60e",
+      "canonical_url": "https://www.autodesk.com/blogs/construction/digital-builder-ep-146-why-the-best-ai-initiatives-start-with-problems-not-technology",
+      "source_url": "https://www.autodesk.com/blogs/construction/digital-builder-ep-146-why-the-best-ai-initiatives-start-with-problems-not-technology/",
+      "title_original": "Digital Builder Ep 146: Why the Best AI Initiatives Start With Problems, Not Technology",
+      "title_ko": null,
+      "source_name": "Autodesk Construction Cloud Blog",
+      "source_id": "autodesk-construction-cloud-blog",
+      "source_type": "official_announcement",
+      "source_priority": 1,
+      "language": "en",
+      "country_or_region": "US",
+      "published_at": "2026-06-30",
+      "collected_at": "2026-07-01T14:27:46+09:00",
+      "section_candidates": [
+        "BIM & Digital Engineering",
+        "CDE & GIS",
+        "AI & Workflow Intelligence"
+      ],
+      "selected_section": "BIM & Digital Engineering",
+      "thumbnail": null,
+      "raw": {
+        "feed_path": "data/raw/2026-06-29/autodesk-construction-cloud-blog/feed.xml",
+        "html_path": null,
+        "text_path": "data/raw/2026-06-29/autodesk-construction-cloud-blog/autodesk-com-47bf5394e60e.txt",
+        "text_sha256": "0979a428a106d09ce4359bf23ba74743c9369df18a581b178bf26bdf57e21102"
+      },
+      "summary": {
+        "ko_short": null,
+        "ko_bullets": [],
+        "excerpt_original": "Construction has no shortage of new technology but making it useful in the real world is a different challenge altogether. At DevCon, I sat down with Josha van Reij, Product Manager of Data & AI at Arcadis, to talk about bridging the gap between emerging technology and project delivery. We explored how Arcadis approaches AI, […] The post Digital Builder Ep 146: Why the Best AI Initiatives Start With Problems, Not Technology appeared first on Digital Builder ."
+      },
+      "scores": {
+        "source_score": 35,
+        "field_application_score": 5,
+        "digital_construction_relevance_score": 4,
+        "recency_score": 10,
+        "diversity_score": 6,
+        "penalty_score": 21,
+        "total_score": 39,
+        "score_reasons": [
+          "source_score=35",
+          "language=en",
+          "published_at=2026-06-30",
+          "field_hits=project"
+        ]
+      },
+      "status": "candidate",
+      "needs_review": true,
+      "notes": "article_fetch_error=HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2026-06-29-ai-times-9a8c78ec8264",
+      "canonical_url": "https://www.aitimes.com/news/articleView.html?idxno=212311",
+      "source_url": "https://www.aitimes.com/news/articleView.html?idxno=212311",
+      "title_original": "목포대교 야간경관 개선…8월 말까지 시범 운영",
+      "title_ko": null,
+      "source_name": "AI타임스",
+      "source_id": "ai-times",
+      "source_type": "industry_media",
+      "source_priority": 2,
+      "language": "ko",
+      "country_or_region": "KR",
+      "published_at": "2026-07-01",
+      "collected_at": "2026-07-01T14:27:55+09:00",
+      "section_candidates": [
+        "Smart Site & Safety Intelligence",
+        "Construction Automation & Robotics",
+        "AI & Workflow Intelligence"
+      ],
+      "selected_section": "Smart Site & Safety Intelligence",
+      "thumbnail": null,
+      "raw": {
+        "feed_path": "data/raw/2026-06-29/ai-times/feed.xml",
+        "html_path": "data/raw/2026-06-29/ai-times/aitimes-com-9a8c78ec8264.html",
+        "text_path": "data/raw/2026-06-29/ai-times/aitimes-com-9a8c78ec8264.txt",
+        "text_sha256": "94358df8112041675fbfdd24e7c0100acb8d0a20c811220d69668d5e17abb8c6"
+      },
+      "summary": {
+        "ko_short": null,
+        "ko_bullets": [],
+        "excerpt_original": "AI 생성 영상목포시가 목포대교 경관조명 특화사업을 마무리하고 1일부터 8월 말까지 두 달간 시범 운영에 들어간다.노후화된 기존 조명을 최신 LED 조명으로 교체하고 다양한 연출 기법을 적용해 목포대교를 야간관광 명소로 키우려는 사업이다.이번 사업은 목포의 대표 해상 교량인 목포대교의 야간경관 경쟁력을 높이기 위해 추진됐다. 목포는 경관조명 개선을 통해 시민과 관광객이 밤에도 즐길 수 있는 볼거리를 늘리고, 대반동 일대 야간관광 콘텐츠와 연계할 계획이다.목포는 시범 운영 기간 조명의 밝기와 연출 프로그램, 운영시간 등을 점검한다."
+      },
+      "scores": {
+        "source_score": 26,
+        "field_application_score": 10,
+        "digital_construction_relevance_score": 4,
+        "recency_score": 11,
+        "diversity_score": 6,
+        "penalty_score": 18,
+        "total_score": 39,
+        "score_reasons": [
+          "source_score=26",
+          "language=ko",
+          "published_at=2026-07-01",
+          "field_hits=시범, 적용"
+        ]
+      },
+      "status": "candidate",
+      "needs_review": false,
+      "notes": ""
+    },
+    {
+      "id": "2026-06-29-ai-times-c4205702551f",
+      "canonical_url": "https://www.aitimes.com/news/articleView.html?idxno=212305",
+      "source_url": "https://www.aitimes.com/news/articleView.html?idxno=212305",
+      "title_original": "아마존, 1.5조 투입해 기업에 AI 엔지니어 파견...FDE 경쟁 합류",
+      "title_ko": null,
+      "source_name": "AI타임스",
+      "source_id": "ai-times",
+      "source_type": "industry_media",
+      "source_priority": 2,
+      "language": "ko",
+      "country_or_region": "KR",
+      "published_at": "2026-07-01",
+      "collected_at": "2026-07-01T14:27:55+09:00",
+      "section_candidates": [
+        "Smart Site & Safety Intelligence",
+        "Construction Automation & Robotics",
+        "AI & Workflow Intelligence"
+      ],
+      "selected_section": "Smart Site & Safety Intelligence",
+      "thumbnail": null,
+      "raw": {
+        "feed_path": "data/raw/2026-06-29/ai-times/feed.xml",
+        "html_path": "data/raw/2026-06-29/ai-times/aitimes-com-c4205702551f.html",
+        "text_path": "data/raw/2026-06-29/ai-times/aitimes-com-c4205702551f.txt",
+        "text_sha256": "6f0ffd4be9740b6042f8049d7cf6c8074fab3cecd9243d7d1eef47dd583abdff"
+      },
+      "summary": {
+        "ko_short": null,
+        "ko_bullets": [],
+        "excerpt_original": "아마존이 기업들의 생성 AI 도입을 가속하기 위해 '전방 배치 엔지니어(FDE)' 조직을 출범한다. 이를 통해 기업 AI 컨설팅 시장 공략을 본격화한다는 구상이다.아마존은 30일(현지시간) 미국 워싱턴에서 열린 아마존웹서비스(AWS) 고객 행사에서 AWS 산하에 '프런티어 AI 엔지니어링 및 서비스(Frontier AI Engineering and Services)' 조직을 신설하고, FDE를 중심으로 한 새로운 사업을 시작한다고 발표했다.AWS는 이번 사업에 초기 10억달러(약 1조5000억원)를 투입한다. 새 조직은 고객사에 5"
+      },
+      "scores": {
+        "source_score": 26,
+        "field_application_score": 5,
+        "digital_construction_relevance_score": 4,
+        "recency_score": 11,
+        "diversity_score": 6,
+        "penalty_score": 18,
+        "total_score": 34,
+        "score_reasons": [
+          "source_score=26",
+          "language=ko",
+          "published_at=2026-07-01",
+          "field_hits=도입"
+        ]
+      },
+      "status": "candidate",
+      "needs_review": false,
+      "notes": ""
+    },
+    {
+      "id": "2026-06-29-digital-today-7cf7550c5d87",
+      "canonical_url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=680199",
+      "source_url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=680199",
+      "title_original": "삼성전자, 세이프 포럼서 2나노·SRAM 로드맵 공개",
+      "title_ko": null,
+      "source_name": "디지털투데이",
+      "source_id": "digital-today",
+      "source_type": "industry_media",
+      "source_priority": 2,
+      "language": "ko",
+      "country_or_region": "KR",
+      "published_at": "2026-07-01",
+      "collected_at": "2026-07-01T14:27:55+09:00",
+      "section_candidates": [
+        "Smart Site & Safety Intelligence",
+        "Construction Automation & Robotics",
+        "AI & Workflow Intelligence"
+      ],
+      "selected_section": "Construction Automation & Robotics",
+      "thumbnail": null,
+      "raw": {
+        "feed_path": "data/raw/2026-06-29/digital-today/feed.xml",
+        "html_path": "data/raw/2026-06-29/digital-today/digitaltoday-co-kr-7cf7550c5d87.html",
+        "text_path": "data/raw/2026-06-29/digital-today/digitaltoday-co-kr-7cf7550c5d87.txt",
+        "text_sha256": "004e0ddbf515f3af9546ef03e76c6df139d0dcd0daf7433da6c6212493de80b3"
+      },
+      "summary": {
+        "ko_short": null,
+        "ko_bullets": [],
+        "excerpt_original": "[디지털투데이 석대건 기자] 삼성전자가 인공지능(AI) 반도체 생태계 확장을 위해 국내외 파트너사와의 협력을 넓힌다. 삼성전자는 1일 서울 서초사옥에서 삼성전자 파운드리 생태계 프로그램인 '세이프(SAFE™) 포럼 2026'을 열고 차세대 파운드리 기술 전략과 생태계 협력 확대 방안을 공개했다.이날 포럼에는 고객사와 파트너사 관계자 400여 명이 참석했다. 반도체 설계를 자동화하는 소프트웨어인 EDA, 회로 설계 시간을 줄여주는 블록인 IP 등 5개 분야 21개 파트너사가 부스를 마련해 삼성전자 파운드리 고객을 지원하는 솔루션을 소"
+      },
+      "scores": {
+        "source_score": 26,
+        "field_application_score": 0,
+        "digital_construction_relevance_score": 18,
+        "recency_score": 11,
+        "diversity_score": 6,
+        "penalty_score": 28,
+        "total_score": 33,
+        "score_reasons": [
+          "source_score=26",
+          "language=ko",
+          "published_at=2026-07-01",
+          "section_hits=자동화"
+        ]
+      },
+      "status": "candidate",
+      "needs_review": false,
+      "notes": ""
+    },
+    {
+      "id": "2026-06-29-construction-dive-b829812ec639",
+      "canonical_url": "https://www.constructiondive.com/news/amtrak-east-river-tunnel-project/824078",
+      "source_url": "https://www.constructiondive.com/news/amtrak-east-river-tunnel-project/824078/",
+      "title_original": "Amtrak keeps $1.6B East River Tunnel project on pace for 2027 finish",
+      "title_ko": null,
+      "source_name": "Construction Dive",
+      "source_id": "construction-dive",
+      "source_type": "industry_media",
+      "source_priority": 2,
+      "language": "en",
+      "country_or_region": "US",
+      "published_at": "2026-06-30",
+      "collected_at": "2026-07-01T14:27:46+09:00",
+      "section_candidates": [
+        "BIM & Digital Engineering",
+        "CDE & GIS",
+        "Smart Site & Safety Intelligence",
+        "Construction Automation & Robotics",
+        "AI & Workflow Intelligence"
+      ],
+      "selected_section": "BIM & Digital Engineering",
+      "thumbnail": null,
+      "raw": {
+        "feed_path": "data/raw/2026-06-29/construction-dive/feed.xml",
+        "html_path": null,
+        "text_path": "data/raw/2026-06-29/construction-dive/constructiondive-com-b829812ec639.txt",
+        "text_sha256": "c5c4782642514e4e0fd5550ae81cb12724431aa70404d85283f006c308268b78"
+      },
+      "summary": {
+        "ko_short": null,
+        "ko_bullets": [],
+        "excerpt_original": "Though the overall program is still on track, crews pushed back the opening of one of the rail lines by one month, according to a project update meeting."
+      },
+      "scores": {
+        "source_score": 26,
+        "field_application_score": 5,
+        "digital_construction_relevance_score": 4,
+        "recency_score": 10,
+        "diversity_score": 6,
+        "penalty_score": 21,
+        "total_score": 30,
+        "score_reasons": [
+          "source_score=26",
+          "language=en",
+          "published_at=2026-06-30",
+          "field_hits=project"
+        ]
+      },
+      "status": "candidate",
+      "needs_review": true,
+      "notes": "article_fetch_error=HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2026-06-29-construction-dive-8e88ae98d892",
+      "canonical_url": "https://www.constructiondive.com/news/how-contractors-prepare-community-pushback-on-data-center-projects/824000",
+      "source_url": "https://www.constructiondive.com/news/how-contractors-prepare-community-pushback-on-data-center-projects/824000/",
+      "title_original": "How contractors can prepare for community pushback on data centers",
+      "title_ko": null,
+      "source_name": "Construction Dive",
+      "source_id": "construction-dive",
+      "source_type": "industry_media",
+      "source_priority": 2,
+      "language": "en",
+      "country_or_region": "US",
+      "published_at": "2026-06-30",
+      "collected_at": "2026-07-01T14:27:46+09:00",
+      "section_candidates": [
+        "BIM & Digital Engineering",
+        "CDE & GIS",
+        "Smart Site & Safety Intelligence",
+        "Construction Automation & Robotics",
+        "AI & Workflow Intelligence"
+      ],
+      "selected_section": "BIM & Digital Engineering",
+      "thumbnail": null,
+      "raw": {
+        "feed_path": "data/raw/2026-06-29/construction-dive/feed.xml",
+        "html_path": null,
+        "text_path": "data/raw/2026-06-29/construction-dive/constructiondive-com-8e88ae98d892.txt",
+        "text_sha256": "437d568a99a62372a8b4ab89693dad14c51245c9eca9be8ee6d43b0bea2f2d93"
+      },
+      "summary": {
+        "ko_short": null,
+        "ko_bullets": [],
+        "excerpt_original": "Although contractors can’t eliminate the risk of community opposition, “there are things they can do to avoid becoming the insurer of that risk,” said Mark Carter, partner at law firm Buchalter."
+      },
+      "scores": {
+        "source_score": 26,
+        "field_application_score": 5,
+        "digital_construction_relevance_score": 4,
+        "recency_score": 10,
+        "diversity_score": 6,
+        "penalty_score": 21,
+        "total_score": 30,
+        "score_reasons": [
+          "source_score=26",
+          "language=en",
+          "published_at=2026-06-30",
+          "field_hits=contractor"
+        ]
+      },
+      "status": "candidate",
+      "needs_review": true,
+      "notes": "article_fetch_error=HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2026-06-29-digital-today-1f5f01ed8669",
+      "canonical_url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=680254",
+      "source_url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=680254",
+      "title_original": "코리아에셋투자증권, ROE 8% 이상·배당성향 40% 이상 목표 기업가치 제고 계획 공개",
+      "title_ko": null,
+      "source_name": "디지털투데이",
+      "source_id": "digital-today",
+      "source_type": "industry_media",
+      "source_priority": 2,
+      "language": "ko",
+      "country_or_region": "KR",
+      "published_at": "2026-07-01",
+      "collected_at": "2026-07-01T14:27:55+09:00",
+      "section_candidates": [
+        "Smart Site & Safety Intelligence",
+        "Construction Automation & Robotics",
+        "AI & Workflow Intelligence"
+      ],
+      "selected_section": "Smart Site & Safety Intelligence",
+      "thumbnail": null,
+      "raw": {
+        "feed_path": "data/raw/2026-06-29/digital-today/feed.xml",
+        "html_path": "data/raw/2026-06-29/digital-today/digitaltoday-co-kr-1f5f01ed8669.html",
+        "text_path": "data/raw/2026-06-29/digital-today/digitaltoday-co-kr-1f5f01ed8669.txt",
+        "text_sha256": "c513a3005f4bba6b38fa85a7a6ef2e3cb558a801716094a6ebe9bd1c8ba58367"
+      },
+      "summary": {
+        "ko_short": null,
+        "ko_bullets": [],
+        "excerpt_original": "[디지털투데이 김지선 에디터] 코리아에셋투자증권(190650)은 중장기 기업가치 제고와 책임경영을 위해 FY2026부터 FY2028까지 ROE 8% 이상 달성과 배당성향 40% 이상의 현금배당정책 유지를 목표로 제시했다고 1일 공시했다. 회사는 시장과 주주의 신뢰를 공고히 하겠다는 방향도 함께 내놨다.회사는 목표 달성을 위한 실행 과제로 이사회 중심경영 체제 확립과 선진적 ESG 체제 구축을 제시했다. 경영의 신속성을 높이고 자원 배분 효율을 높이기 위해 이사회 내 위원회 설치도 추진한다.세부적으로는 각자대표이사를 선임해 대표이사별"
+      },
+      "scores": {
+        "source_score": 26,
+        "field_application_score": 0,
+        "digital_construction_relevance_score": 4,
+        "recency_score": 11,
+        "diversity_score": 6,
+        "penalty_score": 18,
+        "total_score": 29,
+        "score_reasons": [
+          "source_score=26",
+          "language=ko",
+          "published_at=2026-07-01"
+        ]
+      },
+      "status": "candidate",
+      "needs_review": false,
+      "notes": ""
+    },
+    {
+      "id": "2026-06-29-digital-today-91db0d7c3249",
+      "canonical_url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=680202",
+      "source_url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=680202",
+      "title_original": "퀄컴, 엣지AI·자율주행 논문 경연대회 지원자 모집",
+      "title_ko": null,
+      "source_name": "디지털투데이",
+      "source_id": "digital-today",
+      "source_type": "industry_media",
+      "source_priority": 2,
+      "language": "ko",
+      "country_or_region": "KR",
+      "published_at": "2026-07-01",
+      "collected_at": "2026-07-01T14:27:55+09:00",
+      "section_candidates": [
+        "Smart Site & Safety Intelligence",
+        "Construction Automation & Robotics",
+        "AI & Workflow Intelligence"
+      ],
+      "selected_section": "Smart Site & Safety Intelligence",
+      "thumbnail": null,
+      "raw": {
+        "feed_path": "data/raw/2026-06-29/digital-today/feed.xml",
+        "html_path": "data/raw/2026-06-29/digital-today/digitaltoday-co-kr-91db0d7c3249.html",
+        "text_path": "data/raw/2026-06-29/digital-today/digitaltoday-co-kr-91db0d7c3249.txt",
+        "text_sha256": "929cb96efadf5a62ddf88815a5d738977f55e659b7aaf4b3e682587f1958cae6"
+      },
+      "summary": {
+        "ko_short": null,
+        "ko_bullets": [],
+        "excerpt_original": "[디지털투데이 석대건 기자] 퀄컴이 국내 이공계 대학원생의 연구 역량 발굴에 나섰다. 퀄컴 테크놀로지스(Qualcomm Technologies Inc.)는 학술 논문 경연 대회 '퀄컴 이노베이션 펠로우십 코리아 2026'에 참여할 국내 대학원생을 모집한다고 1일 밝혔다.퀄컴 이노베이션 펠로우십 코리아는 국내 이공계 인재의 연구 활동을 지원하는 학술 논문 경연 대회다. 퀄컴은 혁신·실행·팀워크를 핵심 가치로 삼아 이공계 대학원생의 성과 창출을 장려하고 있다. 인공지능 생태계와 미래 기술 발전을 도모하기 위해 지난 2020년부터 매년"
+      },
+      "scores": {
+        "source_score": 26,
+        "field_application_score": 0,
+        "digital_construction_relevance_score": 4,
+        "recency_score": 11,
+        "diversity_score": 6,
+        "penalty_score": 18,
+        "total_score": 29,
+        "score_reasons": [
+          "source_score=26",
+          "language=ko",
+          "published_at=2026-07-01"
+        ]
+      },
+      "status": "candidate",
+      "needs_review": false,
+      "notes": ""
+    },
+    {
+      "id": "2026-06-29-geo-week-news-5e9f885583fa",
+      "canonical_url": "https://www.geoweeknews.com/articles/the-vessel-that-never-sleeps",
+      "source_url": "https://www.geoweeknews.com/articles/the-vessel-that-never-sleeps/",
+      "title_original": "The Vessel That Never Sleeps",
+      "title_ko": null,
+      "source_name": "Geo Week News",
+      "source_id": "geo-week-news",
+      "source_type": "industry_media",
+      "source_priority": 2,
+      "language": "en",
+      "country_or_region": "US",
+      "published_at": "2026-06-30",
+      "collected_at": "2026-07-01T14:27:47+09:00",
+      "section_candidates": [
+        "Reality Capture & Digital Survey",
+        "CDE & GIS"
+      ],
+      "selected_section": "Reality Capture & Digital Survey",
+      "thumbnail": null,
+      "raw": {
+        "feed_path": "data/raw/2026-06-29/geo-week-news/feed.xml",
+        "html_path": "data/raw/2026-06-29/geo-week-news/geoweeknews-com-5e9f885583fa.html",
+        "text_path": "data/raw/2026-06-29/geo-week-news/geoweeknews-com-5e9f885583fa.txt",
+        "text_sha256": "fe758684f450d734c8d6fa458af3e72ff77138dc3c53fd85ac449d81ed1028fa"
+      },
+      "summary": {
+        "ko_short": null,
+        "ko_bullets": [],
+        "excerpt_original": "Most of the ocean floor has never been mapped at modern resolution. To change that off Florida's coast, Woolpert sent a boat with no crew, a globally distributed team working around the clock, and a processing pipeline built to keep pace with a vessel that never sleeps."
+      },
+      "scores": {
+        "source_score": 26,
+        "field_application_score": 0,
+        "digital_construction_relevance_score": 4,
+        "recency_score": 10,
+        "diversity_score": 6,
+        "penalty_score": 18,
+        "total_score": 28,
+        "score_reasons": [
+          "source_score=26",
+          "language=en",
+          "published_at=2026-06-30"
+        ]
+      },
+      "status": "candidate",
+      "needs_review": false,
+      "notes": ""
+    },
+    {
+      "id": "2026-06-29-construction-dive-4ff96f5fdb5e",
+      "canonical_url": "https://www.constructiondive.com/news/military-research-facilities-falling-into-disrepair-report-says/824070",
+      "source_url": "https://www.constructiondive.com/news/military-research-facilities-falling-into-disrepair-report-says/824070/",
+      "title_original": "Military research facilities falling into disrepair, report says",
+      "title_ko": null,
+      "source_name": "Construction Dive",
+      "source_id": "construction-dive",
+      "source_type": "industry_media",
+      "source_priority": 2,
+      "language": "en",
+      "country_or_region": "US",
+      "published_at": "2026-06-30",
+      "collected_at": "2026-07-01T14:27:46+09:00",
+      "section_candidates": [
+        "BIM & Digital Engineering",
+        "CDE & GIS",
+        "Smart Site & Safety Intelligence",
+        "Construction Automation & Robotics",
+        "AI & Workflow Intelligence"
+      ],
+      "selected_section": "BIM & Digital Engineering",
+      "thumbnail": null,
+      "raw": {
+        "feed_path": "data/raw/2026-06-29/construction-dive/feed.xml",
+        "html_path": null,
+        "text_path": "data/raw/2026-06-29/construction-dive/constructiondive-com-4ff96f5fdb5e.txt",
+        "text_sha256": "efc9d27904f843ab83c95e00083c7d82510e3db58454ded8e539424d789f5eeb"
+      },
+      "summary": {
+        "ko_short": null,
+        "ko_bullets": [],
+        "excerpt_original": "Aging infrastructure is hampering the country’s ability to maintain a technically advanced warfighting capability, says the Defense Research Enterprise Review."
+      },
+      "scores": {
+        "source_score": 26,
+        "field_application_score": 0,
+        "digital_construction_relevance_score": 4,
+        "recency_score": 10,
+        "diversity_score": 6,
+        "penalty_score": 21,
+        "total_score": 25,
+        "score_reasons": [
+          "source_score=26",
+          "language=en",
+          "published_at=2026-06-30"
+        ]
+      },
+      "status": "candidate",
+      "needs_review": true,
+      "notes": "article_fetch_error=HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2026-06-29-ai-times-07aadb816fca",
+      "canonical_url": "https://www.aitimes.com/news/articleView.html?idxno=212309",
+      "source_url": "https://www.aitimes.com/news/articleView.html?idxno=212309",
+      "title_original": "KAIST, 동물 행동 인지·분석 AI 파운데이션 모델 개발",
+      "title_ko": null,
+      "source_name": "AI타임스",
+      "source_id": "ai-times",
+      "source_type": "industry_media",
+      "source_priority": 2,
+      "language": "ko",
+      "country_or_region": "KR",
+      "published_at": "2026-07-01",
+      "collected_at": "2026-07-01T14:27:55+09:00",
+      "section_candidates": [
+        "Smart Site & Safety Intelligence",
+        "Construction Automation & Robotics",
+        "AI & Workflow Intelligence"
+      ],
+      "selected_section": "Smart Site & Safety Intelligence",
+      "thumbnail": null,
+      "raw": {
+        "feed_path": "data/raw/2026-06-29/ai-times/feed.xml",
+        "html_path": "data/raw/2026-06-29/ai-times/aitimes-com-07aadb816fca.html",
+        "text_path": "data/raw/2026-06-29/ai-times/aitimes-com-07aadb816fca.txt",
+        "text_sha256": "ba929a58d9fd8608da78b563e3f50818f91c624a3c1f8da5c1610be29b2d925c"
+      },
+      "summary": {
+        "ko_short": null,
+        "ko_bullets": [],
+        "excerpt_original": "한국과학기술원(KAIST, 총장 이광형)은 김대수 뇌인지과학과 교수 연구팀이 동물 움직임을 언어처럼 읽고 해석하는 AI 모델 ‘비헤이버트(BehaVERT)’를 개발했다고 1일 밝혔다. 연구팀은 동물의 골격 움직임을 자연어 단어에 해당하는 ‘토큰’으로 변환해 AI 모델 비헤이버트를 학습했다. 이를 통해 동물 행동을 언어처럼 분석하는 새로운 AI 접근법을 제시했다고 전했다. 생쥐의 코, 귀, 척추, 사지, 꼬리 등 신체 부위 골격 좌표를 토큰으로 변환한 뒤 자연어 처리에 사용되는 BERT 기반 트랜스포머 모델에 입력했다. 그 결과, 단"
+      },
+      "scores": {
+        "source_score": 26,
+        "field_application_score": 0,
+        "digital_construction_relevance_score": 4,
+        "recency_score": 11,
+        "diversity_score": 6,
+        "penalty_score": 30,
+        "total_score": 17,
+        "score_reasons": [
+          "source_score=26",
+          "language=ko",
+          "published_at=2026-07-01",
+          "penalty_hits=동물"
+        ]
+      },
+      "status": "candidate",
+      "needs_review": false,
+      "notes": ""
+    }
+  ]
+}

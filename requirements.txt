@@ -1,0 +1,1 @@
+# Phase 2 will add runtime dependencies such as feedparser, beautifulsoup4, httpx, and playwright.

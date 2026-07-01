@@ -1,0 +1,507 @@
+{
+  "collection_date": "2026-06-29",
+  "collector": "search_gdelt",
+  "candidate_count": 9,
+  "candidates": [
+    {
+      "id": "2026-06-29-gdelt-c4d98e8e29b8",
+      "canonical_url": "https://www.shorouknews.com/news/view.aspx?cdate=30062026&id=627096bb-c26d-43ef-aed6-e4792aa76be1",
+      "source_url": "https://www.shorouknews.com/news/view.aspx?cdate=30062026&id=627096bb-c26d-43ef-aed6-e4792aa76be1",
+      "title_original": "إسرائيل تكشف عن طموح عسكري جديد : تطوير أسلحة ليزر للهجوم من الفضاء",
+      "title_ko": null,
+      "source_name": "shorouknews.com",
+      "source_id": "gdelt-search",
+      "source_type": "general_news",
+      "source_priority": 5,
+      "language": "zh",
+      "country_or_region": "Egypt",
+      "published_at": "2026-06-30",
+      "collected_at": "2026-07-01T14:29:40+09:00",
+      "section_candidates": [
+        "BIM & Digital Engineering"
+      ],
+      "selected_section": null,
+      "thumbnail": null,
+      "raw": {
+        "feed_path": null,
+        "html_path": null,
+        "text_path": null,
+        "text_sha256": null
+      },
+      "summary": {
+        "ko_short": null,
+        "ko_bullets": [],
+        "excerpt_original": null
+      },
+      "scores": {
+        "source_score": 0,
+        "field_application_score": 0,
+        "digital_construction_relevance_score": 0,
+        "recency_score": 0,
+        "diversity_score": 0,
+        "total_score": 0
+      },
+      "status": "candidate",
+      "needs_review": true,
+      "notes": "Supplemental GDELT search result for query: BIM施工"
+    },
+    {
+      "id": "2026-06-29-gdelt-60d69de7f0c9",
+      "canonical_url": "https://www.queenslandcountrylife.com.au/story/9301803/john-kilroy-visionary-red-meat-champion-dies-aged-73-in-brisbane",
+      "source_url": "https://www.queenslandcountrylife.com.au/story/9301803/john-kilroy-visionary-red-meat-champion-dies-aged-73-in-brisbane/",
+      "title_original": "John Kilroy : Visionary red meat champion dies aged 73 in Brisbane | Queensland Country Life",
+      "title_ko": null,
+      "source_name": "queenslandcountrylife.com.au",
+      "source_id": "gdelt-search",
+      "source_type": "general_news",
+      "source_priority": 5,
+      "language": "zh",
+      "country_or_region": "Australia",
+      "published_at": "2026-06-30",
+      "collected_at": "2026-07-01T14:29:40+09:00",
+      "section_candidates": [
+        "BIM & Digital Engineering"
+      ],
+      "selected_section": null,
+      "thumbnail": null,
+      "raw": {
+        "feed_path": null,
+        "html_path": null,
+        "text_path": null,
+        "text_sha256": null
+      },
+      "summary": {
+        "ko_short": null,
+        "ko_bullets": [],
+        "excerpt_original": null
+      },
+      "scores": {
+        "source_score": 0,
+        "field_application_score": 0,
+        "digital_construction_relevance_score": 0,
+        "recency_score": 0,
+        "diversity_score": 0,
+        "total_score": 0
+      },
+      "status": "candidate",
+      "needs_review": true,
+      "notes": "Supplemental GDELT search result for query: BIM施工"
+    },
+    {
+      "id": "2026-06-29-gdelt-05011990c2a0",
+      "canonical_url": "https://www.fingerlakes1.com/2026/06/24/transforming-industries-the-revolutionary-impact-of-aerial-drone-surveys",
+      "source_url": "https://www.fingerlakes1.com/2026/06/24/transforming-industries-the-revolutionary-impact-of-aerial-drone-surveys/",
+      "title_original": "Transforming Industries : The Revolutionary Impact of Aerial Drone Surveys",
+      "title_ko": null,
+      "source_name": "fingerlakes1.com",
+      "source_id": "gdelt-search",
+      "source_type": "general_news",
+      "source_priority": 5,
+      "language": "zh",
+      "country_or_region": "United States",
+      "published_at": "2026-06-24",
+      "collected_at": "2026-07-01T14:31:07+09:00",
+      "section_candidates": [
+        "CDE & GIS"
+      ],
+      "selected_section": null,
+      "thumbnail": null,
+      "raw": {
+        "feed_path": null,
+        "html_path": null,
+        "text_path": null,
+        "text_sha256": null
+      },
+      "summary": {
+        "ko_short": null,
+        "ko_bullets": [],
+        "excerpt_original": null
+      },
+      "scores": {
+        "source_score": 0,
+        "field_application_score": 0,
+        "digital_construction_relevance_score": 0,
+        "recency_score": 0,
+        "diversity_score": 0,
+        "total_score": 0
+      },
+      "status": "candidate",
+      "needs_review": true,
+      "notes": "Supplemental GDELT search result for query: BIM GIS集成"
+    },
+    {
+      "id": "2026-06-29-gdelt-9e10f4e1f3f0",
+      "canonical_url": "http://www.indiagazette.com/news/279144222/noida-international-airport-selects-octave-attune-eam-to-build-a-unified-asset-intelligence-foundation",
+      "source_url": "http://www.indiagazette.com/news/279144222/noida-international-airport-selects-octave-attune-eam-to-build-a-unified-asset-intelligence-foundation",
+      "title_original": "Noida International Airport selects Octave Attune EAM to build a unified asset intelligence foundation",
+      "title_ko": null,
+      "source_name": "indiagazette.com",
+      "source_id": "gdelt-search",
+      "source_type": "general_news",
+      "source_priority": 5,
+      "language": "zh",
+      "country_or_region": "India",
+      "published_at": "2026-06-24",
+      "collected_at": "2026-07-01T14:31:07+09:00",
+      "section_candidates": [
+        "CDE & GIS"
+      ],
+      "selected_section": null,
+      "thumbnail": null,
+      "raw": {
+        "feed_path": null,
+        "html_path": null,
+        "text_path": null,
+        "text_sha256": null
+      },
+      "summary": {
+        "ko_short": null,
+        "ko_bullets": [],
+        "excerpt_original": null
+      },
+      "scores": {
+        "source_score": 0,
+        "field_application_score": 0,
+        "digital_construction_relevance_score": 0,
+        "recency_score": 0,
+        "diversity_score": 0,
+        "total_score": 0
+      },
+      "status": "candidate",
+      "needs_review": true,
+      "notes": "Supplemental GDELT search result for query: BIM GIS集成"
+    },
+    {
+      "id": "2026-06-29-gdelt-e980066c4927",
+      "canonical_url": "https://spacing.ca/national/2026/06/30/book-review-louis-kahn-the-importance-of-a-drawing",
+      "source_url": "https://spacing.ca/national/2026/06/30/book-review-louis-kahn-the-importance-of-a-drawing/",
+      "title_original": "Book Review : Louis Kahn - The Importance of a Drawing - Spacing National",
+      "title_ko": null,
+      "source_name": "spacing.ca",
+      "source_id": "gdelt-search",
+      "source_type": "general_news",
+      "source_priority": 5,
+      "language": "zh",
+      "country_or_region": "Canada",
+      "published_at": "2026-06-30",
+      "collected_at": "2026-07-01T14:31:39+09:00",
+      "section_candidates": [
+        "Smart Site & Safety Intelligence"
+      ],
+      "selected_section": null,
+      "thumbnail": null,
+      "raw": {
+        "feed_path": null,
+        "html_path": null,
+        "text_path": null,
+        "text_sha256": null
+      },
+      "summary": {
+        "ko_short": null,
+        "ko_bullets": [],
+        "excerpt_original": null
+      },
+      "scores": {
+        "source_score": 0,
+        "field_application_score": 0,
+        "digital_construction_relevance_score": 0,
+        "recency_score": 0,
+        "diversity_score": 0,
+        "total_score": 0
+      },
+      "status": "candidate",
+      "needs_review": true,
+      "notes": "Supplemental GDELT search result for query: 施工现场AI监控"
+    },
+    {
+      "id": "2026-06-29-gdelt-375453949c8c",
+      "canonical_url": "https://www.forbes.com/sites/dawnthilmany/2026/06/30/initiatives-to-bridge-the-digital-divide-for-small-business",
+      "source_url": "https://www.forbes.com/sites/dawnthilmany/2026/06/30/initiatives-to-bridge-the-digital-divide-for-small-business/",
+      "title_original": "Initiatives To Bridge The Digital Divide For Small Business",
+      "title_ko": null,
+      "source_name": "forbes.com",
+      "source_id": "gdelt-search",
+      "source_type": "general_news",
+      "source_priority": 5,
+      "language": "zh",
+      "country_or_region": "United States",
+      "published_at": "2026-06-30",
+      "collected_at": "2026-07-01T14:31:39+09:00",
+      "section_candidates": [
+        "Smart Site & Safety Intelligence"
+      ],
+      "selected_section": null,
+      "thumbnail": null,
+      "raw": {
+        "feed_path": null,
+        "html_path": null,
+        "text_path": null,
+        "text_sha256": null
+      },
+      "summary": {
+        "ko_short": null,
+        "ko_bullets": [],
+        "excerpt_original": null
+      },
+      "scores": {
+        "source_score": 0,
+        "field_application_score": 0,
+        "digital_construction_relevance_score": 0,
+        "recency_score": 0,
+        "diversity_score": 0,
+        "total_score": 0
+      },
+      "status": "candidate",
+      "needs_review": true,
+      "notes": "Supplemental GDELT search result for query: 施工现场AI监控"
+    },
+    {
+      "id": "2026-06-29-gdelt-b05440a52910",
+      "canonical_url": "https://city.udn.com/2976/7291863?raid=7296754",
+      "source_url": "https://city.udn.com/2976/7291863?raid=7296754",
+      "title_original": "國際現勢 -- 開欄文 - 時事論壇",
+      "title_ko": null,
+      "source_name": "city.udn.com",
+      "source_id": "gdelt-search",
+      "source_type": "general_news",
+      "source_priority": 5,
+      "language": "zh",
+      "country_or_region": "Taiwan",
+      "published_at": "2026-06-30",
+      "collected_at": "2026-07-01T14:32:04+09:00",
+      "section_candidates": [
+        "Construction Automation & Robotics"
+      ],
+      "selected_section": null,
+      "thumbnail": null,
+      "raw": {
+        "feed_path": null,
+        "html_path": null,
+        "text_path": null,
+        "text_sha256": null
+      },
+      "summary": {
+        "ko_short": null,
+        "ko_bullets": [],
+        "excerpt_original": null
+      },
+      "scores": {
+        "source_score": 0,
+        "field_application_score": 0,
+        "digital_construction_relevance_score": 0,
+        "recency_score": 0,
+        "diversity_score": 0,
+        "total_score": 0
+      },
+      "status": "candidate",
+      "needs_review": true,
+      "notes": "Supplemental GDELT search result for query: 建筑机器人"
+    },
+    {
+      "id": "2026-06-29-gdelt-596a26c9606a",
+      "canonical_url": "http://www.china.org.cn/2026-06/29/content_118573554.shtml",
+      "source_url": "http://www.china.org.cn/2026-06/29/content_118573554.shtml",
+      "title_original": "实事求是 : Seeking truth from facts",
+      "title_ko": null,
+      "source_name": "china.org.cn",
+      "source_id": "gdelt-search",
+      "source_type": "general_news",
+      "source_priority": 5,
+      "language": "zh",
+      "country_or_region": "China",
+      "published_at": "2026-06-30",
+      "collected_at": "2026-07-01T14:32:04+09:00",
+      "section_candidates": [
+        "Construction Automation & Robotics"
+      ],
+      "selected_section": null,
+      "thumbnail": null,
+      "raw": {
+        "feed_path": null,
+        "html_path": null,
+        "text_path": null,
+        "text_sha256": null
+      },
+      "summary": {
+        "ko_short": null,
+        "ko_bullets": [],
+        "excerpt_original": null
+      },
+      "scores": {
+        "source_score": 0,
+        "field_application_score": 0,
+        "digital_construction_relevance_score": 0,
+        "recency_score": 0,
+        "diversity_score": 0,
+        "total_score": 0
+      },
+      "status": "candidate",
+      "needs_review": true,
+      "notes": "Supplemental GDELT search result for query: 建筑机器人"
+    },
+    {
+      "id": "2026-06-29-gdelt-b86aaceded37",
+      "canonical_url": "https://www.fandompost.com/2026/06/29/red-river-anime-sets-closing-theme-song-with-miisha-shimizu",
+      "source_url": "https://www.fandompost.com/2026/06/29/red-river-anime-sets-closing-theme-song-with-miisha-shimizu/",
+      "title_original": "  Red River  Anime Sets Closing Theme Song With Miisha Shimizu",
+      "title_ko": null,
+      "source_name": "fandompost.com",
+      "source_id": "gdelt-search",
+      "source_type": "general_news",
+      "source_priority": 5,
+      "language": "zh",
+      "country_or_region": "Japan",
+      "published_at": "2026-06-29",
+      "collected_at": "2026-07-01T14:33:01+09:00",
+      "section_candidates": [
+        "AI & Workflow Intelligence"
+      ],
+      "selected_section": null,
+      "thumbnail": null,
+      "raw": {
+        "feed_path": null,
+        "html_path": null,
+        "text_path": null,
+        "text_sha256": null
+      },
+      "summary": {
+        "ko_short": null,
+        "ko_bullets": [],
+        "excerpt_original": null
+      },
+      "scores": {
+        "source_score": 0,
+        "field_application_score": 0,
+        "digital_construction_relevance_score": 0,
+        "recency_score": 0,
+        "diversity_score": 0,
+        "total_score": 0
+      },
+      "status": "candidate",
+      "needs_review": true,
+      "notes": "Supplemental GDELT search result for query: 工程大语言模型"
+    }
+  ],
+  "run_log": [
+    {
+      "provider": "gdelt",
+      "query": "建筑信息模型",
+      "status": "failed",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "provider": "gdelt",
+      "query": "BIM施工",
+      "language": "zh",
+      "section": "BIM & Digital Engineering",
+      "status": "ok",
+      "result_count": 2
+    },
+    {
+      "provider": "gdelt",
+      "query": "工程数字化",
+      "status": "failed",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "provider": "gdelt",
+      "query": "施工激光扫描",
+      "status": "failed",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "provider": "gdelt",
+      "query": "移动激光雷达",
+      "status": "failed",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "provider": "gdelt",
+      "query": "无人机工地测绘",
+      "status": "failed",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "provider": "gdelt",
+      "query": "工程CDE",
+      "status": "failed",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "provider": "gdelt",
+      "query": "工程GIS",
+      "status": "failed",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "provider": "gdelt",
+      "query": "BIM GIS集成",
+      "language": "zh",
+      "section": "CDE & GIS",
+      "status": "ok",
+      "result_count": 2
+    },
+    {
+      "provider": "gdelt",
+      "query": "智慧工地",
+      "status": "failed",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "provider": "gdelt",
+      "query": "施工现场AI监控",
+      "language": "zh",
+      "section": "Smart Site & Safety Intelligence",
+      "status": "ok",
+      "result_count": 2
+    },
+    {
+      "provider": "gdelt",
+      "query": "工地物联网传感器",
+      "status": "failed",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "provider": "gdelt",
+      "query": "建筑机器人",
+      "language": "zh",
+      "section": "Construction Automation & Robotics",
+      "status": "ok",
+      "result_count": 2
+    },
+    {
+      "provider": "gdelt",
+      "query": "放样机器人",
+      "status": "failed",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "provider": "gdelt",
+      "query": "建筑3D打印",
+      "status": "failed",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "provider": "gdelt",
+      "query": "AI工程管理",
+      "status": "failed",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "provider": "gdelt",
+      "query": "工程大语言模型",
+      "language": "zh",
+      "section": "AI & Workflow Intelligence",
+      "status": "ok",
+      "result_count": 2
+    },
+    {
+      "provider": "gdelt",
+      "query": "AI图纸审查",
+      "language": "zh",
+      "section": "AI & Workflow Intelligence",
+      "status": "ok",
+      "result_count": 2
+    }
+  ]
+}

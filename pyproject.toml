@@ -1,0 +1,10 @@
+[project]
+name = "dc-newsletter"
+version = "0.1.0"
+description = "Automation-first newsletter system for Weekly Digital Construction Hot Topics"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

@@ -1,0 +1,50 @@
+[
+  {
+    "section": "BIM & Digital Engineering",
+    "languages": {
+      "en": ["BIM construction", "ISO 19650 construction", "model based delivery construction"],
+      "ko": ["건설 BIM", "BIM 수행지원", "디지털 엔지니어링 건설"],
+      "zh": ["建筑信息模型", "BIM施工", "工程数字化"]
+    }
+  },
+  {
+    "section": "Reality Capture & Digital Survey",
+    "languages": {
+      "en": ["reality capture construction", "mobile LiDAR construction", "drone mapping construction"],
+      "ko": ["디지털서베이", "건설 LiDAR", "드론 현장 측량"],
+      "zh": ["施工激光扫描", "移动激光雷达", "无人机工地测绘"]
+    }
+  },
+  {
+    "section": "CDE & GIS",
+    "languages": {
+      "en": ["common data environment construction", "GIS construction management", "BIM GIS integration"],
+      "ko": ["건설 CDE", "공통데이터환경", "건설 GIS"],
+      "zh": ["工程CDE", "工程GIS", "BIM GIS集成"]
+    }
+  },
+  {
+    "section": "Smart Site & Safety Intelligence",
+    "languages": {
+      "en": ["smart construction site", "AI CCTV construction", "IoT construction site sensors"],
+      "ko": ["스마트현장", "건설현장 AI CCTV", "현장 IoT 센서"],
+      "zh": ["智慧工地", "施工现场AI监控", "工地物联网传感器"]
+    }
+  },
+  {
+    "section": "Construction Automation & Robotics",
+    "languages": {
+      "en": ["construction robotics", "robotic layout construction", "construction 3D printing"],
+      "ko": ["건설로봇", "먹매김 로봇", "건설 3D 프린팅"],
+      "zh": ["建筑机器人", "放样机器人", "建筑3D打印"]
+    }
+  },
+  {
+    "section": "AI & Workflow Intelligence",
+    "languages": {
+      "en": ["AI construction workflow", "LLM construction documents", "AI drawing review construction"],
+      "ko": ["건설 AI 업무 자동화", "건설 LLM", "AI 도면 검토"],
+      "zh": ["AI工程管理", "工程大语言模型", "AI图纸审查"]
+    }
+  }
+]
