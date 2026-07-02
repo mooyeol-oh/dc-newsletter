@@ -8,7 +8,7 @@ Newsletter name: `Weekly Digital Construction Hot Topics`
 
 Publishing unit: `디지털건설팀`
 
-Author label: `디지털건설팀 오무열`
+Author label: `GS건설 디지털건설팀 오무열`
 
 Main slogan:
 
@@ -156,6 +156,7 @@ Writing style:
 - Use 평서형 as the main style.
 - Use 일부 명사형 종결 only where it improves newsletter readability, labels, and summary headers.
 - Avoid overly technical explanations unless they are necessary for practical understanding.
+- Avoid exposing collection mechanisms such as RSS, search API, or scraping in reader-facing summaries unless that mechanism itself is the subject of the article.
 
 Article card structure:
 
@@ -163,7 +164,7 @@ Article card structure:
 기사 제목
 출처 · 날짜 · 언어
 핵심 요약
-GS건설 적용 관점에서는
+종합건설사 적용 관점에서는
 원문 보기
 ```
 
@@ -171,8 +172,7 @@ Weekly synthesis structure:
 
 ```text
 이번 주 관찰 포인트
-GS건설 적용 가능성
-후속 연구과제 후보
+연구과제 아이디어
 ```
 
 ## Source Policy
@@ -216,8 +216,7 @@ Selection criteria:
 Interpretation criteria:
 
 ```text
-- GS건설 적용 가능성
-- 디지털건설팀 관점
+- 종합건설사 적용 가능성
 - 연구과제 후보 여부
 ```
 

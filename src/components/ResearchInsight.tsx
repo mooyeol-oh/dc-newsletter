@@ -16,7 +16,7 @@ export function ResearchInsight({ issue }: ResearchInsightProps) {
           <p>{insight.weekly_observation}</p>
         </div>
         <div>
-          <h2>GS건설 적용 가능성</h2>
+          <h2>연구과제 아이디어</h2>
           <p>{insight.gsenc_application}</p>
         </div>
       </div>

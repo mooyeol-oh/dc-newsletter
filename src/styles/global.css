@@ -202,7 +202,8 @@ a {
 }
 
 .issue-card h2 {
-  font-size: 1.25rem;
+  font-size: 1.35rem;
+  line-height: 1.35;
   margin: 8px 0;
 }
 
@@ -227,7 +228,7 @@ a {
 }
 
 .issue-header h1 {
-  font-size: clamp(2rem, 4vw, 3.7rem);
+  font-size: clamp(1.8rem, 3.4vw, 3rem);
 }
 
 .issue-header p {
@@ -271,13 +272,13 @@ a {
 }
 
 .featured-section h1 {
-  font-size: clamp(1.8rem, 3.6vw, 3.2rem);
+  font-size: clamp(1.65rem, 3vw, 2.7rem);
 }
 
 .featured-grid {
   display: grid;
   gap: 16px;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
   margin-top: 24px;
 }
 
@@ -400,12 +401,15 @@ a {
 }
 
 .research-section {
-  border-top: 3px solid #60a06a;
-  padding-top: 24px;
+  background: #ffffff;
+  border: 1px solid #d8dfda;
+  border-top: 4px solid #60a06a;
+  border-radius: 8px;
+  padding: clamp(22px, 4vw, 34px);
 }
 
 .research-grid > div {
-  background: #e8efeb;
+  background: #f0f5f2;
   border-radius: 8px;
   padding: 22px;
 }

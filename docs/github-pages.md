@@ -34,9 +34,10 @@ Repository: https://github.com/mooyeol-oh/dc-newsletter
 Public data on main: generated for issue 2026-07-05
 GitHub Pages URL: https://mooyeol-oh.github.io/dc-newsletter/
 Phase 6 status: complete
-Latest verified deployment trigger: eb3ac47 Trigger Pages deploy after enabling Pages
-Verified workflow run: 28513960488
+Latest verified deployment: 63e3837 Fix issue detail research topics rendering
+Verified workflow run: 28515007284
 Verified result: build success, deploy success, site/public JSON URLs return 200 OK
+Verified issue detail route: https://mooyeol-oh.github.io/dc-newsletter/#/issues/2026-07-05 renders content
 ```
 
 Deployment notes:
@@ -44,6 +45,7 @@ Deployment notes:
 - Repository Settings -> Pages must use GitHub Actions as the source.
 - Earlier failures were caused by GitHub Pages being disabled for the repository.
 - After enabling Pages manually, the `Deploy GitHub Pages` workflow completed successfully.
+- A later issue-detail white screen was caused by missing `research_topics[].related_sections` data; the React component now tolerates missing values and the first issue JSON includes related sections.
 - Keep issue index URLs base-safe for project-site routing. Use hash-only issue links such as `#/issues/2026-07-05` or generate links inside the React app from `issue_id`.
 
 If the project is deployed as a GitHub Pages project site, configure the Vite `base` path to match the repository name, for example:

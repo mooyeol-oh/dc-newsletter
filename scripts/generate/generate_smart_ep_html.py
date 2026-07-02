@@ -54,7 +54,7 @@ def render_article(article: dict) -> str:
         <strong>핵심 요약</strong><br>{html(article.get("summary_ko"))}
       </div>
       <div style="font-size:14px;line-height:1.7;color:#26332f;margin-bottom:12px;">
-        <strong>GS건설 적용 관점에서는</strong><br>{html(article.get("gsenc_view"))}
+        <strong>종합건설사 적용 관점에서는</strong><br>{html(article.get("gsenc_view"))}
       </div>
       <div style="margin-bottom:12px;">{tags}</div>
       <a href="{html(article_url(article))}" target="_blank" rel="noopener noreferrer" style="color:#0f6658;font-weight:800;text-decoration:none;">원문 보기</a>
@@ -108,8 +108,8 @@ def render_smart_ep(issue: dict) -> str:
         <tr>
           <td style="background:#12313c;color:#ffffff;padding:30px 28px;">
             <div style="font-size:13px;font-weight:800;color:#9ee6c1;">{html(issue.get("publisher"))}</div>
-            <div style="font-size:30px;line-height:1.2;font-weight:900;margin:8px 0;">{html(issue.get("newsletter_name"))}</div>
-            <div style="font-size:15px;color:#dcebe6;">{html(issue.get("period", {}).get("label"))} · {html(issue.get("slogan"))}</div>
+            <div style="font-size:30px;line-height:1.2;font-weight:900;margin:8px 0;">{html(issue.get("issue_title") or issue.get("newsletter_name"))}</div>
+            <div style="font-size:15px;color:#dcebe6;">{html(issue.get("newsletter_name"))} · {html(issue.get("period", {}).get("label"))} · {html(issue.get("slogan"))}</div>
           </td>
         </tr>
         {draft_notice}
@@ -119,9 +119,7 @@ def render_smart_ep(issue: dict) -> str:
             <div style="font-size:24px;line-height:1.35;font-weight:900;color:#12313c;margin:5px 0 8px;">{html(featured.get("title_ko"))}</div>
             <div style="font-size:13px;color:#64736d;margin-bottom:14px;">{html(featured.get("source_name"))} · {html(featured.get("published_at"))} · {html(language_label(featured.get("language")))}</div>
             <div style="font-size:14px;line-height:1.7;color:#26332f;margin-bottom:12px;"><strong>핵심 요약</strong><br>{html(featured.get("summary_ko"))}</div>
-            <div style="font-size:14px;line-height:1.7;color:#26332f;margin-bottom:12px;"><strong>디지털건설팀 관점</strong><br>{html(featured.get("dc_team_view"))}</div>
-            <div style="font-size:14px;line-height:1.7;color:#26332f;margin-bottom:12px;"><strong>GS건설 적용 관점에서는</strong><br>{html(featured.get("gsenc_application_view"))}</div>
-            <div style="font-size:14px;line-height:1.7;color:#26332f;margin-bottom:12px;"><strong>후속 연구과제 후보</strong><br>{html(featured.get("research_potential"))}</div>
+            <div style="font-size:14px;line-height:1.7;color:#26332f;margin-bottom:12px;"><strong>종합건설사 적용 관점에서는</strong><br>{html(featured.get("gsenc_application_view"))}</div>
             <a href="{html(featured.get("url"))}" target="_blank" rel="noopener noreferrer" style="color:#0f6658;font-weight:800;text-decoration:none;">원문 보기</a>
           </td>
         </tr>
@@ -131,7 +129,7 @@ def render_smart_ep(issue: dict) -> str:
             <div style="font-size:13px;font-weight:800;color:#9ee6c1;">08. Research Insight</div>
             <div style="font-size:18px;line-height:1.5;font-weight:900;margin:8px 0;">이번 주 관찰 포인트</div>
             <div style="font-size:14px;line-height:1.7;color:#e6f0ec;margin-bottom:14px;">{html(research.get("weekly_observation"))}</div>
-            <div style="font-size:18px;line-height:1.5;font-weight:900;margin:8px 0;">GS건설 적용 가능성</div>
+            <div style="font-size:18px;line-height:1.5;font-weight:900;margin:8px 0;">연구과제 아이디어</div>
             <div style="font-size:14px;line-height:1.7;color:#e6f0ec;">{html(research.get("gsenc_application"))}</div>
           </td>
         </tr>

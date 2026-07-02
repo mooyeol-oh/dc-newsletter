@@ -12,9 +12,9 @@ Smart Construction · BIM · Reality Capture · GIS
 
 1. 최신 디지털건설·스마트건설 기술 동향 파악
 2. 글로벌 실무 적용 사례 모니터링
-3. GS건설 적용 가능성 검토
-4. 디지털건설팀 관점의 연구과제 후보 도출
-5. GitHub Pages 기반 지식 축적 및 전사 공유
+3. 종합건설사 적용 가능성 검토
+4. 연구과제 아이디어 도출
+5. 웹 기반 지식 축적 및 전사 공유
 
 ## 발행 정보
 
@@ -25,7 +25,7 @@ Smart Construction · BIM · Reality Capture · GIS
 | 대상 독자 | 전사 공유용 |
 | 발행 주기 | 주간 |
 | 첫 발행 기간 | 2026.06.29 - 2026.07.05 |
-| 작성자 표기 | 디지털건설팀 오무열 |
+| 작성자 표기 | GS건설 디지털건설팀 오무열 |
 | 메인 슬로건 | Smart Construction · BIM · Reality Capture · GIS |
 
 ## 섹션 구성
@@ -105,7 +105,8 @@ Current deployment status:
 Repository push completed.
 First issue public JSON generated and deployed.
 GitHub Pages deployment completed through GitHub Actions.
-Site URL and public JSON URLs return 200 OK.
+Site URL, issue detail route, and public JSON URLs verified.
+Latest verified fix: 63e3837 Fix issue detail research topics rendering.
 ```
 
 Repository:

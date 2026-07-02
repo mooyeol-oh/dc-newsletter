@@ -90,10 +90,26 @@ def public_article(article: dict[str, Any]) -> dict[str, Any]:
     }
 
 
+def public_featured_issue(featured: dict[str, Any]) -> dict[str, Any]:
+    return {
+        "article_id": featured.get("article_id"),
+        "title_ko": featured.get("title_ko"),
+        "source_name": featured.get("source_name"),
+        "published_at": featured.get("published_at"),
+        "language": featured.get("language"),
+        "url": featured.get("url"),
+        "thumbnail": featured.get("thumbnail"),
+        "summary_ko": featured.get("summary_ko"),
+        "gsenc_application_view": featured.get("gsenc_application_view"),
+        "needs_review": featured.get("needs_review", False),
+    }
+
+
 def public_issue(issue: dict[str, Any]) -> dict[str, Any]:
     safe_issue = {
         "issue_id": issue.get("issue_id"),
         "newsletter_name": issue.get("newsletter_name"),
+        "issue_title": issue.get("issue_title"),
         "publisher": issue.get("publisher"),
         "author_label": issue.get("author_label"),
         "slogan": issue.get("slogan"),
@@ -101,7 +117,7 @@ def public_issue(issue: dict[str, Any]) -> dict[str, Any]:
         "published_at": issue.get("published_at"),
         "status": issue.get("status"),
         "review": issue.get("review"),
-        "featured_issue": issue.get("featured_issue"),
+        "featured_issue": public_featured_issue(issue.get("featured_issue") or {}),
         "sections": [],
         "research_insight": issue.get("research_insight"),
     }
@@ -138,7 +154,8 @@ def update_public_index(issue: dict[str, Any]) -> Path:
         {
             "issue_id": issue["issue_id"],
             "period_label": issue.get("period", {}).get("label"),
-            "title": issue.get("newsletter_name"),
+            "title": issue.get("issue_title") or issue.get("newsletter_name"),
+            "newsletter_name": issue.get("newsletter_name"),
             "featured_title": issue.get("featured_issue", {}).get("title_ko"),
             "published_at": issue.get("published_at"),
             "url": f"#/issues/{issue['issue_id']}",

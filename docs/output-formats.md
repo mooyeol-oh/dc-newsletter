@@ -115,7 +115,7 @@ Article card:
 제목
 출처 · 날짜
 핵심 요약
-GS건설 적용 관점에서는
+종합건설사 적용 관점에서는
 원문 보기
 ```
 
@@ -142,10 +142,11 @@ Markdown 복사용
 Recommended structure:
 
 ```markdown
-# Weekly Digital Construction Hot Topics
+# 지리공간 데이터와 스마트 현장 운영의 확장
 
-기간: 2026.06.29 - 2026.07.05  
-작성: 디지털건설팀 오무열  
+뉴스레터: Weekly Digital Construction Hot Topics
+기간: 2026.06.29 - 2026.07.05
+작성: GS건설 디지털건설팀 오무열
 슬로건: Smart Construction · BIM · Reality Capture · GIS
 
 ## 이번 주 대표 이슈
@@ -177,7 +178,7 @@ Article block:
 
 요약: ...
 
-**GS건설 적용 관점에서는**  
+**종합건설사 적용 관점에서는**
 ...
 ```
 

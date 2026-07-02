@@ -21,12 +21,12 @@ from scripts.rank.ranking import (
 from scripts.utils.files import PROJECT_ROOT, write_json, write_text
 
 SECTION_SUMMARIES = {
-    "BIM & Digital Engineering": "BIM, 디지털 엔지니어링, 모델 기반 협업과 표준화 관련 후보를 검토한다.",
-    "Reality Capture & Digital Survey": "LiDAR, 드론, 포인트클라우드, Scan-to-BIM 등 현장 데이터 취득 관련 후보를 검토한다.",
-    "CDE & GIS": "CDE, GIS, 데이터 플랫폼, 프로젝트 대시보드와 데이터 거버넌스 관련 후보를 검토한다.",
-    "Smart Site & Safety Intelligence": "AI CCTV, IoT 센서, 작업자 위치 추적, 스마트 안전 관련 후보를 검토한다.",
-    "Construction Automation & Robotics": "건설로봇, 자동화 장비, 3D 프린팅, 피지컬 AI 관련 후보를 검토한다.",
-    "AI & Workflow Intelligence": "문서, 도면, 보고서, 계약, 견적 등 지식 업무 자동화 관련 후보를 검토한다.",
+    "BIM & Digital Engineering": "BIM, 디지털 엔지니어링, 모델 기반 협업과 표준화 등 관련 동향을 살펴본다.",
+    "Reality Capture & Digital Survey": "LiDAR, 드론, 포인트클라우드, Scan-to-BIM 등 현장 데이터 취득 관련 동향을 살펴본다.",
+    "CDE & GIS": "CDE, GIS, 데이터 플랫폼, 프로젝트 대시보드와 데이터 거버넌스 등 관련 동향을 살펴본다.",
+    "Smart Site & Safety Intelligence": "AI CCTV, IoT 센서, 작업자 위치 추적, 스마트 안전 등 현장 운영 관련 동향을 살펴본다.",
+    "Construction Automation & Robotics": "건설로봇, 자동화 장비, 3D 프린팅, 피지컬 AI 등 건설 자동화 관련 동향을 살펴본다.",
+    "AI & Workflow Intelligence": "문서, 도면, 보고서, 계약, 견적 등 지식 업무 자동화 관련 동향을 살펴본다.",
 }
 
 
@@ -55,7 +55,7 @@ def article_public_stub(candidate: dict[str, Any]) -> dict[str, Any]:
         "url": candidate.get("canonical_url") or candidate.get("source_url"),
         "thumbnail": None,
         "summary_ko": placeholder_summary(excerpt),
-        "gsenc_view": "검토 후 GS건설 적용 관점을 작성한다.",
+        "gsenc_view": "검토 후 종합건설사 적용 관점을 작성한다.",
         "tags": candidate.get("section_candidates") or [],
         "needs_review": candidate.get("needs_review", False),
         "score": candidate.get("scores", {}).get("total_score", 0),
@@ -92,8 +92,8 @@ def featured_stub(candidate: dict[str, Any] | None) -> dict[str, Any]:
         "url": candidate.get("canonical_url") or candidate.get("source_url"),
         "thumbnail": None,
         "summary_ko": placeholder_summary(candidate.get("summary", {}).get("excerpt_original")),
-        "dc_team_view": "검토 후 디지털건설팀 관점 해석을 작성한다.",
-        "gsenc_application_view": "검토 후 GS건설 적용 관점을 작성한다.",
+        "dc_team_view": "검토 후 주요 시사점을 작성한다.",
+        "gsenc_application_view": "검토 후 종합건설사 적용 관점을 작성한다.",
         "research_potential": "검토 후 후속 연구과제 후보 여부를 작성한다.",
         "score": candidate.get("scores", {}).get("total_score", 0),
         "score_reasons": candidate.get("scores", {}).get("score_reasons", []),
@@ -103,7 +103,7 @@ def featured_stub(candidate: dict[str, Any] | None) -> dict[str, Any]:
 def placeholder_summary(excerpt: str | None) -> str:
     if excerpt:
         clipped = excerpt[:260].strip()
-        return f"요약·번역 필요. RSS/원문 발췌: {clipped}"
+        return f"요약·번역 필요. 원문 발췌: {clipped}"
     return "요약·번역 필요. 원문 확인 후 작성한다."
 
 
@@ -133,8 +133,9 @@ def build_draft(
     return {
         "issue_id": issue_id,
         "newsletter_name": "Weekly Digital Construction Hot Topics",
+        "issue_title": "이번 주 디지털건설 주요 동향",
         "publisher": "디지털건설팀",
-        "author_label": "디지털건설팀 오무열",
+        "author_label": "GS건설 디지털건설팀 오무열",
         "slogan": "Smart Construction · BIM · Reality Capture · GIS",
         "period": {
             "start": start,
@@ -158,7 +159,7 @@ def build_draft(
         "sections": sections,
         "research_insight": {
             "weekly_observation": "선정 기사 검토 후 이번 주 관찰 포인트를 작성한다.",
-            "gsenc_application": "선정 기사 검토 후 GS건설 적용 가능성을 작성한다.",
+            "gsenc_application": "선정 기사 검토 후 연구과제 아이디어를 작성한다.",
             "research_topics": [],
             "review_note": "Phase 3에서는 Research Insight를 자동 생성하지 않는다.",
         },

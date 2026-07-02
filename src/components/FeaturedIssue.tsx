@@ -23,16 +23,8 @@ export function FeaturedIssue({ issue }: FeaturedIssueProps) {
           <p>{featured.summary_ko}</p>
         </div>
         <div>
-          <strong>디지털건설팀 관점</strong>
-          <p>{featured.dc_team_view}</p>
-        </div>
-        <div>
-          <strong>GS건설 적용 관점에서는</strong>
+          <strong>종합건설사 적용 관점에서는</strong>
           <p>{featured.gsenc_application_view}</p>
-        </div>
-        <div>
-          <strong>후속 연구과제 후보</strong>
-          <p>{featured.research_potential}</p>
         </div>
       </div>
       <a className="button-link" href={featured.url} target="_blank" rel="noreferrer">

@@ -67,14 +67,15 @@ newsletter JSON -> GitHub Pages
 
 최종 주간 뉴스레터 데이터는 다음 구조를 따른다.
 
-Phase 3에서 생성되는 draft는 사람이 검토할 초안이다. 이 단계에서는 영어·중국어 번역, 한국어 요약, GS건설 적용 관점, Research Insight가 자동 생성되지 않을 수 있으며 placeholder 또는 검토 메모를 포함한다. Phase 5 이후에는 Codex가 현재 수집된 원문, RSS 발췌, processed metadata를 읽고 검토용 요약·번역·해석을 같은 draft JSON에 직접 반영한다. 이때도 `review.approved=false`를 유지하며, 공개용 JSON은 생성하지 않는다.
+Phase 3에서 생성되는 draft는 사람이 검토할 초안이다. 이 단계에서는 영어·중국어 번역, 한국어 요약, 종합건설사 적용 관점, Research Insight가 자동 생성되지 않을 수 있으며 placeholder 또는 검토 메모를 포함한다. Phase 5 이후에는 Codex가 현재 수집된 원문, 수집 메타데이터, processed metadata를 읽고 검토용 요약·번역·해석을 같은 draft JSON에 직접 반영한다. 이때도 `review.approved=false`를 유지하며, 공개용 JSON은 생성하지 않는다.
 
 ```json
 {
   "issue_id": "2026-07-05",
   "newsletter_name": "Weekly Digital Construction Hot Topics",
+  "issue_title": "지리공간 데이터와 스마트 현장 운영의 확장",
   "publisher": "디지털건설팀",
-  "author_label": "디지털건설팀 오무열",
+  "author_label": "GS건설 디지털건설팀 오무열",
   "slogan": "Smart Construction · BIM · Reality Capture · GIS",
   "period": {
     "start": "2026-06-29",
@@ -107,8 +108,8 @@ Phase 3에서 생성되는 draft는 사람이 검토할 초안이다. 이 단계
     "url": "https://example.com",
     "thumbnail": "public/images/articles/example.jpg",
     "summary_ko": "대표 이슈 요약",
-    "dc_team_view": "디지털건설팀 관점 해석",
-    "gsenc_application_view": "GS건설 적용 관점",
+    "dc_team_view": "주요 시사점",
+    "gsenc_application_view": "종합건설사 적용 관점",
     "research_potential": "연구과제화 가능성",
     "needs_review": false,
     "generation_note": "생성 또는 검토 메모"
@@ -133,7 +134,7 @@ Phase 3에서 생성되는 draft는 사람이 검토할 초안이다. 이 단계
           "url": "https://example.com",
           "thumbnail": null,
           "summary_ko": "검토용 한국어 요약",
-          "gsenc_view": "GS건설 적용 관점",
+          "gsenc_view": "종합건설사 적용 관점",
           "tags": [],
           "needs_review": false,
           "review_note": "검토 메모",
@@ -144,10 +145,10 @@ Phase 3에서 생성되는 draft는 사람이 검토할 초안이다. 이 단계
   ],
   "research_insight": {
     "weekly_observation": "이번 주 관찰 포인트",
-    "gsenc_application": "GS건설 적용 가능성",
+    "gsenc_application": "연구과제 아이디어",
     "research_topics": [
       {
-        "title": "후속 연구과제 후보",
+        "title": "후속 연구과제 아이디어",
         "description": "설명",
         "related_sections": ["Reality Capture & Digital Survey"]
       }
@@ -173,7 +174,7 @@ GitHub Pages에 노출되는 기사 데이터는 원문 전문을 포함하지 �
   "url": "https://example.com",
   "thumbnail": "public/images/articles/example.jpg",
   "summary_ko": "3문장 이내 요약",
-  "gsenc_view": "GS건설 적용 관점",
+  "gsenc_view": "종합건설사 적용 관점",
   "tags": ["BIM", "Digital Engineering"],
   "needs_review": false
 }

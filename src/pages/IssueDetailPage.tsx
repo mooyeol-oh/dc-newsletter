@@ -40,8 +40,10 @@ export function IssueDetailPage({ issueId }: IssueDetailPageProps) {
       <section className="issue-header">
         <div>
           <span className="eyebrow">{issue.period.label}</span>
-          <h1>{issue.newsletter_name}</h1>
-          <p>{issue.slogan}</p>
+          <h1>{issue.issue_title ?? issue.newsletter_name}</h1>
+          <p>
+            {issue.newsletter_name} · {issue.slogan}
+          </p>
         </div>
         <dl>
           <div>

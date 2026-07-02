@@ -12,7 +12,7 @@ export function IssueCard({ issue }: IssueCardProps) {
       <span className="eyebrow">{issue.period_label}</span>
       <h2>{issue.title}</h2>
       <p>{issue.featured_title}</p>
-      <span className="meta">발행 예정일 {issue.published_at}</span>
+      <span className="meta">발행일 {issue.published_at}</span>
     </a>
   );
 }

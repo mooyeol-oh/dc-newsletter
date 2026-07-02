@@ -191,7 +191,7 @@ Newsletter metadata:
 ```text
 Newsletter name: Weekly Digital Construction Hot Topics
 Publisher: 디지털건설팀
-Author label: 디지털건설팀 오무열
+Author label: GS건설 디지털건설팀 오무열
 Slogan: Smart Construction · BIM · Reality Capture · GIS
 ```
 
@@ -205,7 +205,9 @@ Public JSON: generated
 Repository push: completed
 GitHub Pages URL: https://mooyeol-oh.github.io/dc-newsletter/
 Phase 6: completed
-Latest verified deployment trigger: eb3ac47 Trigger Pages deploy after enabling Pages
-Verified workflow run: 28513960488
+Latest verified deployment: 63e3837 Fix issue detail research topics rendering
+Verified workflow run: 28515007284
 Verified result: build success, deploy success, site/public JSON URLs return 200 OK
+Verified issue detail route: https://mooyeol-oh.github.io/dc-newsletter/#/issues/2026-07-05 renders content
+Post-deployment fix: Research Insight rendering now handles missing related_sections safely, and first issue JSON includes related section tags.
 ```

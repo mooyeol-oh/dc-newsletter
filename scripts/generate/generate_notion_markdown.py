@@ -40,7 +40,7 @@ def render_article(article: dict) -> list[str]:
         "",
         f"요약: {text(article.get('summary_ko'))}",
         "",
-        "**GS건설 적용 관점에서는**  ",
+        "**종합건설사 적용 관점에서는**",
         text(article.get("gsenc_view")),
         "",
     ]
@@ -49,10 +49,11 @@ def render_article(article: dict) -> list[str]:
 
 def render_notion(issue: dict) -> str:
     lines = [
-        f"# {text(issue.get('newsletter_name'))}",
+        f"# {text(issue.get('issue_title') or issue.get('newsletter_name'))}",
         "",
-        f"기간: {text(issue.get('period', {}).get('label'))}  ",
-        f"작성: {text(issue.get('author_label'))}  ",
+        f"뉴스레터: {text(issue.get('newsletter_name'))}",
+        f"기간: {text(issue.get('period', {}).get('label'))}",
+        f"작성: {text(issue.get('author_label'))}",
         f"슬로건: {text(issue.get('slogan'))}",
         "",
     ]
@@ -78,14 +79,8 @@ def render_notion(issue: dict) -> str:
             "",
             f"요약: {text(featured.get('summary_ko'))}",
             "",
-            "**디지털건설팀 관점**  ",
-            text(featured.get("dc_team_view")),
-            "",
-            "**GS건설 적용 관점에서는**  ",
+        "**종합건설사 적용 관점에서는**",
             text(featured.get("gsenc_application_view")),
-            "",
-            "**후속 연구과제 후보**  ",
-            text(featured.get("research_potential")),
             "",
         ]
     )
@@ -108,11 +103,11 @@ def render_notion(issue: dict) -> str:
             "",
             text(research.get("weekly_observation")),
             "",
-            "### GS건설 적용 가능성",
+            "### 연구과제 아이디어",
             "",
             text(research.get("gsenc_application")),
             "",
-            "### 후속 연구과제 후보",
+            "### 후속 연구과제 아이디어",
             "",
         ]
     )

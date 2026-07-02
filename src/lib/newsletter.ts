@@ -13,6 +13,7 @@ export type IssueIndexItem = {
   issue_id: string;
   period_label: string;
   title: string;
+  newsletter_name?: string;
   featured_title: string;
   published_at: string;
   url: string;
@@ -50,6 +51,7 @@ export type NewsletterSection = {
 export type NewsletterIssue = {
   issue_id: string;
   newsletter_name: string;
+  issue_title?: string;
   publisher: string;
   author_label: string;
   slogan: string;

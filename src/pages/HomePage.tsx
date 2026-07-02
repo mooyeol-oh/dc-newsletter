@@ -21,7 +21,7 @@ export function HomePage() {
           <h1>Weekly Digital Construction Hot Topics</h1>
           <p>
             디지털건설·스마트건설 분야의 기술 동향과 글로벌 실무 적용 사례를
-            GitHub Pages 기반으로 축적하고 공유한다.
+            주간 단위로 정리해 공유한다.
           </p>
         </div>
         <div className="hero-panel">

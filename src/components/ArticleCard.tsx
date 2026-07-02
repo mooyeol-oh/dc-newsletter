@@ -21,7 +21,7 @@ export function ArticleCard({ article }: ArticleCardProps) {
       <div className="article-body">
         <strong>핵심 요약</strong>
         <p>{article.summary_ko}</p>
-        <strong>GS건설 적용 관점에서는</strong>
+        <strong>종합건설사 적용 관점에서는</strong>
         <p>{article.gsenc_view}</p>
       </div>
       <div className="tag-row">
